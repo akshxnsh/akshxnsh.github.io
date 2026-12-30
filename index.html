@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M3 24C10 4 14 4 16 16s6 12 13-6%27 fill=%27none%27 stroke=%27%23ff4a1c%27 stroke-width=%275%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<title>Akshansh Singh</title>
+<meta name="description" content="Akshansh Singh. I build software that holds up when things go wrong. Projects with demos you can watch and run on the page.">
+<meta property="og:title" content="Akshansh Singh"><meta property="og:description" content="I build software that holds up when things go wrong."><meta property="og:type" content="website"><meta property="og:url" content="https://akshxnsh.github.io/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#131313;--soft:#5a5a5a;--line:#ff4a1c;--g:clamp(26px,5vw,72px);--w:clamp(4px,.45vw,6px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 clamp(17px,1.5vw,20px)/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+section{position:relative}
+svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ln{fill:none;stroke:var(--line);stroke-width:var(--w);stroke-linecap:round;stroke-linejoin:round}
+h1,h2,p{margin:0}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+
+#bar{position:sticky;top:0;z-index:5;height:52px;margin-bottom:-52px;background:#fff;display:flex;align-items:center;gap:clamp(16px,2.4vw,30px);padding:0 calc(var(--g) + 14px);font-size:16px;font-weight:500}
+#bar b{font-weight:800;margin-right:auto;white-space:nowrap}#bar a{text-decoration:none;padding:12px 0}#bar a:hover{text-decoration:underline}
+@media(max-width:600px){#bar{padding:0 var(--g);font-size:15px;justify-content:space-between}#bar b{display:none}}
+#top{height:100vh;height:100svh;min-height:560px;padding:16vh calc(var(--g) + 14px) 0}
+h1{font-size:clamp(66px,17vw,230px);display:inline-block;margin-left:-.04em}
+#intro{margin-top:clamp(40px,7vh,72px)}#intro p:first-child{font-size:clamp(23px,2.7vw,36px);line-height:1.2;max-width:20em;font-weight:500}#intro p+p{margin-top:14px;color:var(--soft)}
+
+.pin{height:270vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;min-height:520px;overflow:clip}
+.stage .head{position:absolute;left:calc(var(--g) + 14px);right:calc(var(--g) + 14px);top:clamp(66px,10vh,96px)}
+h2{font-size:clamp(44px,7vw,96px)}
+.head p{margin-top:12px;max-width:25em}
+.after{position:absolute;left:calc(var(--g) + 14px);right:calc(var(--g) + 26px);top:calc(62% + clamp(22px,4vh,44px))}
+.after b{display:block;font-weight:800;font-size:clamp(28px,4.6vw,64px);line-height:1.04;letter-spacing:-.03em}
+.after p{margin-top:12px;max-width:34em;color:var(--soft)}
+.count{position:absolute;left:0;top:0;font-weight:800;font-size:clamp(28px,4.6vw,64px);line-height:1.04;letter-spacing:-.03em;font-variant-numeric:tabular-nums;opacity:0}
+.js .after>div{opacity:0;transform:translateY(14px)}
+.js .back .after>div{opacity:1;transform:none;transition:opacity .5s .5s,transform .5s .5s}
+#sun{fill:var(--line);opacity:0}
+.back #sun{opacity:1;transition:opacity .45s}
+#knot,#knotT{opacity:0}
+.back #knot,.back #knotT{opacity:1}
+#knot{stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+#knotT{font-size:15px;font-weight:500;fill:var(--ink)}
+/* the "crash": colour drains at once, nothing eases */
+.dead{--line:#c4c4c4;--ink:#a9a9a9;--soft:#c4c4c4;color:var(--ink)}
+.jolt{animation:jolt .16s linear}
+@keyframes jolt{25%{transform:translate(-5px,3px)}60%{transform:translate(4px,-2px)}}
+
+.film{padding:clamp(70px,13vh,130px) calc(var(--g) + 26px) 18vh calc(var(--g) + 14px)}
+.frame,.cap{right:calc(-26px - var(--g)/2)}
+.cap{position:relative}
+.frame{position:relative;width:min(100%,1040px);aspect-ratio:16/9;margin-left:auto}
+.frame>*{position:absolute;}
+.frame video,.frame img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.frame video,.frame img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);background:#0d1117;border-radius:8px}
+.frame .play{position:absolute;inset:auto auto 24px 24px;margin:0;border-radius:99px;display:flex;gap:10px;align-items:center}
+.frame .play::before{content:"";border:solid transparent;border-width:7px 0 7px 12px;border-left-color:#fff}
+.frame .play.up{inset:24px 24px auto auto}.frame.live .play{display:none}
+.pin.short{height:210vh}
+.frame.tall{aspect-ratio:auto;height:clamp(460px,78vh,660px)}
+.term{inset:10px;border-radius:8px;background:#131313;color:#cfcfcf;padding:clamp(12px,2vw,24px);display:flex;flex-direction:column;gap:14px}
+#key{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;font:500 clamp(13px,1.35vw,16px)/1 ui-monospace,Menlo,Consolas,monospace;text-align:center}
+#key i{font-style:normal;padding:7px 0;border-radius:4px;background:#242424;color:#8a8a8a}
+#key i.hit{background:#ff4a1c;color:#131313;font-weight:700}
+#log{flex:1;margin:0;overflow:auto;font:400 14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;scrollbar-color:#555 transparent}
+#log b{color:#fff;font-weight:700}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ctl button{margin:0;background:#fff;color:#131313;padding:14px 18px;font-size:16px}.ctl button+button{background:#333;color:#fff}.ctl button:hover{background:#ddd}.ctl button+button:hover{background:#4a4a4a}
+.ctl button:disabled{opacity:.5;cursor:default}#stat{font-size:15px;color:#b5b5b5}
+@media(max-width:600px){#key{grid-template-columns:repeat(12,1fr);gap:3px;font-size:13px}#key i{padding:5px 0}#log{font-size:13px}.ctl button{font-size:15px;padding:14px 14px}}
+#shut{fill:var(--line)}#slats{stroke:#fff;stroke-width:1.5;opacity:.55}#sold{fill:#fff;font-weight:800;text-anchor:middle;letter-spacing:-.02em}
+.shake{animation:shake .4s linear}@keyframes shake{20%{transform:translateX(9px)}45%{transform:translateX(-7px)}70%{transform:translateX(4px)}}
+.js .frame>*{opacity:0}.js .frame.on>*{opacity:1;transition:opacity .6s}.frame.live .shot{visibility:hidden}.frame.live.waking .shot{visibility:visible}.frame.waking iframe{visibility:hidden}
+.cap{margin:16px 0 0 auto;width:min(100%,1040px);color:var(--soft);font-size:16px;padding-right:16px}
+.storm{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;opacity:0;transform:scale(.3);transition:opacity .5s,transform .7s}
+.blow .storm{opacity:1;transform:none}.spin{animation:spin 7s linear infinite}@keyframes spin{to{transform:rotate(-360deg)}}
+#plan{fill:none;stroke:#b0b0b0;stroke-width:2;stroke-dasharray:2 9;stroke-linecap:round}.tag{font-size:15px;font-weight:500;fill:var(--soft)}
+.ride{fill:var(--ink)}.ride .cut{fill:#fff}.ride .hot{fill:var(--line)}
+.frame.app>*{overflow:hidden}.shot,.frame iframe{inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);border:0;border-radius:8px;background:#fafaf8}
+.shot img{position:static;width:100%;height:100%;border-radius:0;background:none;object-position:top}
+.frame.app .play:disabled{background:#4a4a4a;cursor:default}.frame.app .play:disabled::before{display:none}
+#wake{inset:auto 24px 24px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 20px;font-size:16px;width:fit-content;display:none}.waking #wake{display:block}
+@media(max-width:600px){.frame.app{aspect-ratio:auto;height:min(620px,78svh)}}
+#about{padding:clamp(60px,12vh,120px) calc(var(--g) + 14px) 10vh}
+.big{font-size:clamp(23px,2.7vw,36px);line-height:1.25;font-weight:500;max-width:24em;margin-top:28px;letter-spacing:-.01em}
+h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
+.me{display:grid;grid-template-columns:1fr minmax(0,430px);gap:40px;align-items:end}#face{position:relative;z-index:1;width:100%;height:auto;display:block}
+@media(max-width:860px){.me{grid-template-columns:1fr;gap:0}#face{grid-row:1;width:min(100%,400px);margin:0 auto}.me>div{margin-top:52px}}
+@media(min-width:861px){.me>div{padding-bottom:34px}.me .big{margin-top:20px;font-size:clamp(23px,2.25vw,34px);max-width:23em}}
+.stop{margin-top:clamp(56px,9vh,88px);max-width:36em}.stop p{margin-top:8px}.stop .when{color:var(--soft)}
+#stack{margin:28px 0 0;max-width:900px}#stack div{display:grid;grid-template-columns:11em 1fr;gap:4px 24px;padding:14px 0;border-top:1px solid #dcdcdc}#stack dt{font-weight:800}#stack dd{margin:0}
+@media(max-width:600px){#stack div{grid-template-columns:1fr}}
+#hi{padding:clamp(60px,14vh,140px) calc(var(--g) + 14px) 12vh}
+#hi .mail{display:inline-block;font-weight:800;font-size:clamp(23px,4.4vw,62px);letter-spacing:-.035em;line-height:1.1;margin-top:26px;text-underline-offset:.16em}
+#hi .links{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 28px}
+#sign{width:min(100%,760px);aspect-ratio:2.25;margin-top:clamp(50px,10vh,110px)}
+button{font:500 17px/1 inherit;font-family:inherit;margin-top:22px;padding:15px 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;cursor:pointer}
+button:hover{background:#3a3a3a}
+@media(max-width:600px){.frame .play.up{inset:18px 18px auto auto}.frame .play:not(.up){inset:auto auto 18px 18px}.frame .play{padding:14px 17px;font-size:14px}}
+@media print{#bar{position:static}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<script>document.documentElement.classList.add('js')</script>
+
+<nav id="bar" aria-label="Links"><b>Akshansh Singh</b><a href="Akshansh_Singh_Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="https://github.com/akshxnsh">GitHub</a><a href="https://www.linkedin.com/in/akshanshsingh27">LinkedIn</a><a href="mailto:akshxnsh27.dev@gmail.com">Email</a></nav>
+
+<section id="top">
+  <svg aria-hidden="true"><path class="ln" id="pA"/></svg>
+  <h1 id="name">Akshansh</h1>
+  <div id="intro"><p>I build software that holds up when things go wrong.</p><p>Always up for an interesting problem.</p></div>
+</section>
+
+<section class="pin" id="pinF"><div class="stage" id="stF">
+  <svg aria-hidden="true">
+    <g id="shutG"><rect id="shut"/><path id="slats"/><text id="sold">Sold out</text></g>
+    <path class="ln" id="pQ"/><path class="ln" id="pH"/>
+  </svg>
+  <div class="head"><h2>FlashMart</h2><p>The engine behind a flash sale, where everyone clicks Buy at the same moment.</p></div>
+  <div class="after"><span class="count" id="cF" aria-hidden="true"></span>
+    <div><b>5,000 buyers.<br>500 pairs. Never 501.</b><p>Two people can't buy the last pair. In every load test, FlashMart never sold one it didn't have.</p></div>
+  </div>
+</div></section>
+
+<section class="film" id="film1">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <div class="frame"><video src="flashmart-demo.mp4" poster="flashmart-poster.jpg" muted playsinline preload="metadata" data-from="15" data-to="27" aria-label="FlashMart demo: 5,000 simulated buyers, 500 units"></video><button class="play">Watch the demo, 1:12</button></div>
+  <p class="cap">Java, Spring Boot, Kafka, PostgreSQL, Redis. <a href="https://github.com/akshxnsh/FlashMart">See the code</a></p>
+</section>
+
+<section class="pin" id="pinS"><div class="stage" id="stS">
+  <svg aria-hidden="true">
+    <path id="sun"/><path class="ln" id="pB"/><path class="ln" id="bit"/>
+    <g id="knot"><path d="M-7-7 7 7M7-7-7 7"/></g><text id="knotT">it broke here</text>
+  </svg>
+  <div class="head"><h2>Sundown</h2><p>Cleans old, unused switches out of code while everyone is asleep.</p></div>
+  <div class="after"><span class="count" id="cS" aria-hidden="true"></span>
+    <div><b>Killed at 9:03 PM.<br>Back in 38 seconds.</b><p>I pulled the plug in the middle of a real overnight run. It picked up the same job and skipped the steps that were already done.</p></div>
+  </div>
+</div></section>
+
+<section class="film" id="film2">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <div class="frame"><video src="sundown-demo.mp4" poster="sundown-poster.jpg" muted playsinline preload="metadata" data-from="80" data-to="96" aria-label="Sundown demo: one real overnight run, with the plug pulled at 9:03 PM"></video><button class="play">Watch the demo with sound, 2:35</button></div>
+  <p class="cap">TypeScript, Omega, Tirion, SonarQube Cloud. <a href="https://github.com/akshxnsh/sundown">See the code</a></p>
+</section>
+
+<section class="pin short" id="pinC"><div class="stage" id="stC">
+  <svg aria-hidden="true">
+    <path id="plan"/><text class="tag" id="planT">the usual route</text>
+    <g id="stormG"><g class="storm"><g class="spin"><path id="stormP"/></g></g></g>
+    <path class="ln" id="pC"/>
+    <g class="ride" id="ship"><path d="M-34-15H36L27 2Q26 4 23 4H-24Q-27 4-28 2Z"/><path d="M-27-28h13v11h-13zM-12-28H1v11h-13zM3-28h13v11H3zM-19.500-41h13v11h-13zM21-37h9v20h-9z"/></g>
+  </svg>
+  <div class="head"><h2>ChainGuard</h2><p>Warns small importers before a storm or a strike holds up their goods.</p></div>
+  <div class="after"><div><b>10 days of stock left.<br>Order by 17 November.</b><p>That is the kind of warning it gives: what could go wrong, what it may cost, and the last day to do something about it.</p></div></div>
+</div></section>
+
+<section class="film" id="filmC">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <div class="frame"><video src="chainguard-demo.mp4" poster="chainguard-poster.jpg" muted playsinline preload="metadata" data-from="57" data-to="72" aria-label="ChainGuard demo, with subtitles: risk alerts for a sample importer"></video><button class="play up">Watch the demo with sound, 3:02</button></div>
+  <p class="cap">The company is a sample, the news and weather feeds are real. Python, FastAPI, Google ADK, PostgreSQL, Redis, React. <a href="https://github.com/akshxnsh/Supply-Chain-Intelligence-System">See the code</a></p>
+</section>
+
+<section class="pin short" id="pinD"><div class="stage" id="stD">
+  <svg aria-hidden="true">
+    <path class="ln" id="pD"/>
+    <g class="ride" id="man"><circle cy="-40" r="7"/><path d="M-8 0V-22Q-8-31 0-31T8-22V0Z"/></g>
+    <g class="ride" id="car"><path d="M-46-9V-22Q-45-28-38-29L-27-31-15-44Q-12-47-7-47H12Q17-47 20-43L30-31 40-28Q46-26 46-20V-9Q46-7 43-7H-43Q-46-7-46-9Z"/><path class="cut" d="M-18-31-10-41H0V-31ZM4-41H12L20-31H4Z"/><circle id="drv" class="hot" cx="9" cy="-34" r="4.500"/><circle cx="-26" cy="-7" r="9"/><circle cx="26" cy="-7" r="9"/><circle class="cut" cx="-26" cy="-7" r="3"/><circle class="cut" cx="26" cy="-7" r="3"/></g>
+  </svg>
+  <div class="head"><h2>Driver-On-Call</h2><p>Hire a verified driver for your own car, by the hour, day or week.</p></div>
+  <div class="after"><div><b>Your car.<br>Someone else drives.</b><p>Say where and when, pick a driver nearby, and they come to you.</p></div></div>
+</div></section>
+
+<section class="film" id="filmD">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <!-- put the demo copy's address in data-app and the button starts it in this window -->
+  <div class="frame app" data-app=""><picture class="shot"><source media="(max-width:600px)" srcset="driveroncall-phone.jpg"><img src="driveroncall.jpg" alt="The Driver-On-Call home page, listing drivers who are free nearby"></picture><div id="wake" role="status">Waking the app up. This can take a minute.</div><button class="play">Try it live</button></div>
+  <p class="cap">React, Tailwind, Node, Express, SQLite. <a href="https://github.com/akshxnsh/driver-on-call">See the code</a></p>
+</section>
+
+<section class="pin short" id="pinM"><div class="stage" id="stM">
+  <svg aria-hidden="true"><path class="ln" id="pM"/></svg>
+  <div class="head"><h2>Breaking MQOM</h2><p>MQOM is a digital signature built to survive quantum computers. My B.Tech research went after its secret key.</p></div>
+  <div class="after"><div><b>48 secret bytes.<br>All 48 recovered.</b><p>In a simulated power attack: tiny patterns in how much power a chip would use give the key away.</p></div></div>
+</div></section>
+
+<section class="film" id="film3">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <div class="frame tall"><div class="term">
+    <div id="key" role="img" aria-label="The 48 bytes of the secret key, filled in as they are recovered"></div>
+    <pre id="log" tabindex="0" aria-label="Attack output"></pre>
+    <div class="ctl"><button id="quick">Run the attack</button><button id="orig">Run my original Python script</button><span id="stat" role="status"></span></div>
+  </div></div>
+  <p class="cap">Both run live in your browser with a new key every time. It is a simulation: the power readings are generated, not measured on a chip. Python, NumPy. <a href="https://github.com/akshxnsh/Breaking-mqom-using-CPA">See the code</a></p>
+</section>
+
+<section id="about">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <div class="me"><div><h2>About me</h2>
+  <p class="big">I study computer science at LNMIIT, Jaipur, and graduate in 2027. Most of what I build sits behind the screen: APIs, queues, databases, and what they do on a bad day.</p></div>
+  <img id="face" src="akshansh.webp" width="900" height="753" alt="Portrait of Akshansh Singh"></div>
+  <div class="stop"><h3>Maruti Suzuki</h3><p class="when">Software Development Engineer Intern, June to July 2026</p><p>Built the dashboard the IT team uses to track its equipment: 15+ APIs, logins for 5+ roles, and 40% less manual work.</p></div>
+  <div class="stop"><h3>Plinth</h3><p class="when">Convenor of LNMIIT's tech fest, August 2025 to March 2026</p><p>Ran a budget of over ₹30 lakh across 10+ teams, and helped raise over ₹5 lakh in sponsorship.</p></div>
+  <div class="stop"><h3>LNMIIT, Jaipur</h3><p class="when">B.Tech in Computer Science, 2023 to 2027</p></div>
+  <div class="stop" style="max-width:none"><h3>What I used, and where</h3>
+  <dl id="stack">
+    <div><dt>FlashMart</dt><dd>Java, Spring Boot, Kafka, PostgreSQL, Redis, Flyway, Docker, Gatling, Prometheus, Grafana</dd></div>
+    <div><dt>Sundown</dt><dd>TypeScript, Omega, Tirion, SonarQube Cloud</dd></div>
+    <div><dt>ChainGuard</dt><dd>Python, FastAPI, Google ADK, PostgreSQL, Redis, React</dd></div>
+    <div><dt>Driver-On-Call</dt><dd>React, Tailwind, Node, Express, SQLite</dd></div>
+    <div><dt>Breaking MQOM</dt><dd>Python, NumPy</dd></div>
+    <div><dt>Maruti Suzuki</dt><dd>React, Node, Express, MongoDB</dd></div>
+    <div><dt>Also</dt><dd>C, SQL, MySQL, JUnit 5, Mockito, Testcontainers, AWS EC2, CI/CD</dd></div>
+  </dl></div>
+</section>
+
+<section id="hi">
+  <svg aria-hidden="true"><path class="ln"/></svg>
+  <h2>Say hi</h2>
+  <a class="mail" href="mailto:akshxnsh27.dev@gmail.com">akshxnsh27.dev@gmail.com</a>
+  <p class="links"><a href="Akshansh_Singh_Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="https://github.com/akshxnsh">GitHub</a><a href="https://www.linkedin.com/in/akshanshsingh27">LinkedIn</a></p>
+  <div id="sign" role="img" aria-label="Akshansh, signed by the line"></div>
+</section>
+
+<script src="mqom.js"></script>
+<script>{
+const $=i=>document.getElementById(i),B=document.body;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pA=$('pA'),pB=$('pB'),pQ=$('pQ'),pH=$('pH'),bit=$('bit'),stF=$('stF'),stS=$('stS'),pinF=$('pinF'),pinS=$('pinS'),pM=$('pM'),pinM=$('pinM'),stM=$('stM');
+const pC=$('pC'),pD=$('pD'),pinC=$('pinC'),stC=$('stC'),pinD=$('pinD'),stD=$('stD'),pS=document.querySelector('#hi .ln'),pT=document.querySelector('#about .ln');
+const films=['film1','film2','filmC','filmD','film3'].map(i=>{const el=$(i);return{el,p:el.querySelector('.ln'),frame:el.querySelector('.frame'),cap:el.querySelector('.cap'),cur:0}});
+const SIG={w:284.2,h:126.4,p:'0,102.9 11,92.6 35.8,56.1 58.6,19.7 66.9,8.5 67.2,17.4 59,51.3 50.8,85.3 45.3,100.3 36.1,104.6 24.4,94.1 18.2,78.5 26.5,67.3 44.5,66.7 63.9,68 80.4,52.6 105.2,16.1 111.1,3 103.8,4.2 87.8,34.5 69.8,74.7 59,100.8 68.1,83.7 79.7,71.4 86.4,72.1 81.4,82.2 71.2,86.5 76.1,93.3 82,100 92.8,93.7 105.6,77.4 110.7,70.3 109.8,83.2 102.9,96.3 94.3,98.6 106.2,95.2 122.2,74.8 148.8,32.4 155.6,16.3 147.4,20.5 130.8,52.8 112,99 120.5,83.8 131.5,73.5 136,78.3 129.5,93.4 133,98.2 141.8,92 158,77.6 151.6,75.8 142.3,87 143.3,96.9 153.4,89.6 162,77.4 155.5,92.5 159,97.3 167.1,90.1 174.4,79 168.3,96 175.6,84.9 183.4,78.6 185.6,84.5 181.6,94.5 186.3,95.4 196.9,83.1 201.4,78 200.4,87.9 195.3,95 189.3,95.3 199.9,92.9 213,75.6 233.6,43.2 238.2,31.2 230.4,37.4 217,65.6 204,95.7 211.3,84.6 220.4,77.3 223.9,82.2 219.9,92.2 226,95 252.4,86.1 280.2,79.2 270.6,91.4 216.4,107.2 134,118 63.1,123.4'.split(' ').map(q=>q.split(',').map(Number))};
+const L={},cur={a:0,f:0,b:0,c:0,d:0,m:0,s:0},story={el:$('about'),p:pT,cur:0};let F='before',S='before',tF=0,t0=0,born=0,seen=0;
+bit.style.visibility='hidden';
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=t=>1-(1-t)**3,io=k=>k<.5?2*k*k:1-(2-2*k)**2/2;
+const box=(el,p)=>{const a=el.getBoundingClientRect(),b=p.getBoundingClientRect();return{l:a.left-b.left,t:a.top-b.top,r:a.right-b.left,b:a.bottom-b.top}};
+const draw=(p,len,total)=>{p.style.strokeDasharray=`${Math.max(0,len)} ${total+50}`;p.style.visibility=len>.5?'visible':'hidden'};
+const measure=(p,d)=>{p.setAttribute('d',d);return p.getTotalLength()};
+
+// the queue is one stroke: along the ground, up a body, round a head, down again.
+// t is seconds since the shutter fell; the jolt runs back through the queue from the door
+function queue(t=-1){
+  const{lx,hy,c,n,sp,ph,door}=L.Q,w=sp*.4,k=ph*.2,ny=hy-ph+2*k;let d=`M${lx} 0V${hy-c}Q${lx} ${hy} ${lx+c} ${hy}`;
+  L.q0=0;if(t<0)L.q0=measure(pQ,d);
+  for(let i=n-1;i>=0;i--){const u=t-i*.05,x=door-sp*(i+.55)-(u>0?sp*.75*Math.sin(u*15)*Math.exp(-u*5):0);
+    d+=`H${x-w}C${x-w} ${ny+ph*.12} ${x-w*.5} ${ny} ${x} ${ny}A${k} ${k} 0 0 1 ${x} ${ny-2*k}A${k} ${k} 0 0 1 ${x} ${ny}C${x+w*.5} ${ny} ${x+w} ${ny+ph*.12} ${x+w} ${hy}`}
+  return d+`H${L.Q.sx}`}
+
+function layout(){
+  const W=B.clientWidth,g=parseFloat(getComputedStyle($('top')).paddingLeft)-14,lx=g/2,rx=W-g/2,c=Math.min(28,g/2+8);
+  // name: underline, a loop, then a sweep back to the left margin
+  let H=$('top').clientHeight,n=box($('name'),$('top')),q=box($('intro'),$('top')),y=n.b+4,e=Math.min(n.r,W-g-30),k=Math.min(46,(W-e)*.42);
+  const u=`M${n.l+4} ${y+3}C${n.l+(e-n.l)*.3} ${y-5} ${n.l+(e-n.l)*.65} ${y+7} ${e} ${y-1}`,sy=Math.max(q.b+30,H*.8);
+  L.u=measure(pA,u);
+  L.a=measure(pA,u+`C${e+k} ${y-6} ${e+k*1.5} ${y+k*1.6} ${e+k*.4} ${y+k*1.6}S${e-k*.5} ${y+k*.2} ${e+k*.7} ${y+k*.5}C${rx} ${y+k*2} ${rx} ${sy-20} ${W*.55} ${sy}S${lx} ${sy-10} ${lx} ${H}`);
+  // FlashMart: queue, shop, shutter
+  H=stF.clientHeight;let hy=H*.62,top=box(stF.querySelector('.head'),stF).b;
+  const sw=clamp(W*.26,112,320),sh=Math.min(hy-top-26,sw*1.05,330),ov=Math.max(7,sw*.05),sx=rx-c-ov-sw-W*.02,ph=clamp(W*.075,44,Math.min(96,sh*.62)),sp=ph*.62;
+  L.Q={lx,hy,c,sx,ph,sp,door:sx-sp*.15,n:Math.max(3,Math.floor((sx-lx-c-sp*.4)/sp))};
+  L.q=measure(pQ,queue());
+  const ab=hy-sh*.7,rt=hy-sh,m=5,sr=(sw+2*ov)/m/2;let sc='';for(let i=0;i<m;i++)sc+=`a${sr} ${sr*.8} 0 0 1 ${-2*sr} 0`;
+  const shop=`M${sx} ${hy}V${ab}H${sx-ov}L${sx+ov} ${rt}H${sx+sw-ov}L${sx+sw+ov} ${ab}${sc}H${sx+sw}V${hy}`;
+  L.sh=measure(pH,shop);L.fo=measure(pH,shop+`H${rx-c}Q${rx} ${hy} ${rx} ${hy+c}V${H}`);
+  const at=(el,o)=>{for(const i in o)el.setAttribute(i,o[i])},dh=hy-ab;
+  at($('shut'),{x:sx,y:ab,width:sw,height:dh});
+  let sl='';for(let i=1;i<7;i++)sl+=`M${sx+6} ${ab+dh*i/7}H${sx+sw-6}`;$('slats').setAttribute('d',sl);
+  at($('sold'),{x:sx+sw/2,y:ab+dh*.62});$('sold').style.fontSize=sw*.2+'px';
+  $('shutG').style.transformOrigin=`0 ${ab}px`;
+  // Sundown: horizon and sun
+  H=stS.clientHeight;hy=H*.62;top=box(stS.querySelector('.head'),stS).b;const r=Math.min(W*.3,hy-top-34,340),cx=W>760?W*.6:W*.5;
+  const pre=`M${lx} 0V${hy-c}Q${lx} ${hy} ${lx+c} ${hy}H${cx-r}`,a=-62*Math.PI/180,bx=cx+r*Math.cos(a),by=hy+r*Math.sin(a);
+  L.snap=measure(pB,pre+`A${r} ${r} 0 0 1 ${bx} ${by}`);
+  L.b=measure(pB,pre+`A${r} ${r} 0 0 1 ${cx+r} ${hy}H${rx-c}Q${rx} ${hy} ${rx} ${hy+c}V${H}`);
+  $('sun').setAttribute('d',`M${cx-r} ${hy}A${r} ${r} 0 0 1 ${cx+r} ${hy}Z`);
+  L.gap=clamp(r*.3,34,80);const p0=pB.getPointAtLength(L.snap-L.gap),p1=pB.getPointAtLength(L.snap);
+  L.mx=(p0.x+p1.x)/2;L.my=(p0.y+p1.y)/2;L.fall=hy-L.my-6;
+  bit.setAttribute('d',`M${p0.x-L.mx} ${p0.y-L.my}A${r} ${r} 0 0 1 ${p1.x-L.mx} ${p1.y-L.my}`);
+  $('knot').setAttribute('transform',`translate(${bx} ${by})`);at($('knotT'),{x:bx+16,y:by-10});
+  // MQOM: the line becomes a power trace, sixteen bursts long
+  H=stM.clientHeight;hy=H*.62;top=box(stM.querySelector('.head'),stM).b;
+  let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647,x0=lx+c,x1=rx-c,st=Math.max(3.2,W/300),amp=Math.min(hy-top-24,300),bursts=W>760?16:8;
+  let tr=`M${lx} 0V${hy-c}Q${lx} ${hy} ${x0} ${hy}`,up=1;
+  for(let x=x0+st*3;x<x1-st*3;x+=st){const ph=(x-x0)/(x1-x0)*bursts%1,env=ph<.12?1:.16+.42*Math.sin(Math.PI*ph)**2;tr+=`L${x} ${hy-amp*env*(up?.45+.55*rnd():.22*rnd())}`;up=!up}
+  L.tr=measure(pM,tr+=`L${x1} ${hy}`);L.m=measure(pM,tr+`Q${rx} ${hy} ${rx} ${hy+c}V${H}`);
+  // ChainGuard: the ship leaves the planned route to go under the storm
+  H=stC.clientHeight;hy=H*.62;top=box(stC.querySelector('.head'),stC).b;
+  let A=hy-top,s=Math.min(A*.27,W*.15),yr=top+Math.max(s+16,A*.42),yd=Math.min(hy-4,yr+s*1.55),cc=W*.52,t2=rx-c;
+  pC.setAttribute('d',`M${lx+c} ${yr}`);
+  let cd=`M${lx} 0V${yr-c}Q${lx} ${yr} ${lx+c} ${yr}`;L.c0=measure(pC,cd);
+  L.bend=measure(pC,cd+=`H${cc-s*2.3}`);
+  cd+=`C${cc-s*1.3} ${yr} ${cc-s*1.3} ${yd} ${cc} ${yd}S${cc+s*1.3} ${yr} ${cc+s*2.3} ${yr}`;L.port=measure(pC,cd+`H${Math.max(cc+s*2.3,t2-36)}`);
+  L.c=measure(pC,cd+`H${t2}Q${rx} ${yr} ${rx} ${yr+c}V${H}`);
+  $('plan').setAttribute('d',`M${cc-s*2.3} ${yr}H${cc+s*2.3}`);at($('planT'),{x:cc+s*1.15,y:yr-14});
+  $('planT').style.display=W>760?'':'none';
+  $('stormG').setAttribute('transform',`translate(${cc} ${yr})`);
+  let sp2='';for(const h of[0,Math.PI])for(let i=0;i<=26;i++){const f=i/26,R=s*(.2+.8*f),h2=h+f*3.5;sp2+=`${i?'L':'M'}${(R*Math.cos(h2)).toFixed(1)} ${(R*Math.sin(h2)).toFixed(1)}`}
+  $('stormP').setAttribute('d',sp2+`M${s*.2} 0A${s*.2} ${s*.2} 0 1 1 ${-s*.2} 0A${s*.2} ${s*.2} 0 1 1 ${s*.2} 0`);
+  // Driver-On-Call: a driver walks along the line to a parked car, then the line is a road over two hills
+  H=stD.clientHeight;hy=H*.62;top=box(stD.querySelector('.head'),stD).b;
+  const xc=W>760?W*.3:W*.36,hl=(rx-c-xc-70)/2,ha=Math.min((hy-top)*.42,hl*.42);
+  let dd=`M${lx} 0V${hy-c}Q${lx} ${hy} ${lx+c} ${hy}`;L.d0=measure(pD,dd);L.car=measure(pD,dd+=`H${xc}`);
+  dd+=`h30`;for(const k of W>760?[1,.55]:[.8]){const w=W>760?hl:hl*2;dd+=`c${w*.24} 0 ${w*.28} ${-ha*k} ${w*.5} ${-ha*k}s${w*.26} ${ha*k} ${w*.5} ${ha*k}`}
+  L.park=measure(pD,dd);L.d=measure(pD,dd+`H${rx-c}Q${rx} ${hy} ${rx} ${hy+c}V${H}`);L.sc=clamp(W/900,.72,1.25);
+  // about: straight down the margin, with a curl at every stop
+  {const v=story,FH=v.el.clientHeight,r=Math.min(11,(g+6-lx)/2);const f=box($('face'),v.el),fw=f.r-f.l,R=fw*.4,cx=f.l+fw*.5,cy=f.t+fw*.41,yt=cy-R,yb=f.b+Math.max(1.5,parseFloat(getComputedStyle(pT).strokeWidth)/2);
+    // across the page, once round behind the portrait, and back along under it
+    let d=`M${lx} 0V${yt-c}Q${lx} ${yt} ${lx+c} ${yt}H${cx}A${R} ${R} 0 1 1 ${cx-.1} ${yt}H${rx-c}Q${rx} ${yt} ${rx} ${yt+c}V${yb-c}Q${rx} ${yb} ${rx-c} ${yb}H${lx+c}Q${lx} ${yb} ${lx} ${yb+c}`;
+    for(const h of v.el.querySelectorAll('h3')){const b=box(h,v.el);d+=`V${(b.t+b.b)/2}a${r} ${r} 0 0 0 ${2*r} 0a${r} ${r} 0 0 0 ${-2*r} 0`}
+    v.len=measure(v.p,d+`V${FH}`);v.t=[];let m=0;for(let j=0;j<=240;j++)v.t.push(m=Math.max(m,v.p.getPointAtLength(v.len*j/240).y))}
+  // contact: the line signs the name
+  {const b=box($('sign'),$('hi')),k=Math.min((b.r-b.l)/SIG.w,(b.b-b.t)/SIG.h),P=SIG.p.map(([x,y])=>[b.l+x*k,b.t+y*k]),a=P[0];
+    const z=Math.max(40,b.t-20),pre=`M${lx} 0V${z}C${lx} ${a[1]+10} ${lx+6} ${a[1]+34} ${a[0]} ${a[1]}`;L.s0=measure(pS,`M${lx} 0V${z}`);let d=pre;
+    for(let i=0;i<P.length-1;i++){const o=P[i-1]||P[i],p=P[i],q=P[i+1],n=P[i+2]||q;d+=`C${p[0]+(q[0]-o[0])/6} ${p[1]+(q[1]-o[1])/6} ${q[0]-(n[0]-p[0])/6} ${q[1]-(n[1]-p[1])/6} ${q[0]} ${q[1]}`}
+    L.s=measure(pS,d)}
+  // videos: down the right margin, round the frame, then on
+  films.forEach((v,i)=>{const f=box(v.frame,v.el),cb=box(v.cap,v.el).b,o=12,FH=v.el.clientHeight,y1=Math.max(f.b+30,cb-10);
+    let d=`M${rx} 0V${f.t-o}Q${rx} ${f.t} ${rx-o} ${f.t}H${f.l+o}Q${f.l} ${f.t} ${f.l} ${f.t+o}V${f.b-o}Q${f.l} ${f.b} ${f.l+o} ${f.b}H${rx-o}Q${rx} ${f.b} ${rx} ${f.b-o}V${f.t-o}V${y1}`;
+    d+=`C${rx} ${FH-10} ${lx} ${y1+40} ${lx} ${FH}`;
+    v.len=measure(v.p,d);v.t=[];let m=0;v.fr=0;
+    for(let j=0;j<=240;j++){m=Math.max(m,v.p.getPointAtLength(v.len*j/240).y);v.t.push(m);if(m<=f.t+4)v.fr=v.len*j/240}});
+}
+const atY=(v,y)=>{let i=0;while(i<240&&v.t[i+1]<=y)i++;return y<=0?0:v.len*i/240};
+
+function setF(s,t){F=s;tF=t;stF.classList.toggle('back',s==='done');if(s==='before')stF.classList.remove('shake')}
+function setS(s,t){S=s;t0=t;stS.classList.toggle('back',s==='back'||s==='done');
+  B.classList.toggle('dead',s==='dead'||s==='count');$('cS').style.opacity=s==='count'?1:0}
+const shutter=k=>{$('shutG').style.transform=`scaleY(${k})`;$('shutG').style.visibility=k>0?'visible':'hidden'};
+// things that travel on the tip of the line
+function ride(g,p,len,k=1,tilt=true){const a=p.getPointAtLength(Math.max(0,len-5)),b=p.getPointAtLength(len);
+  g.setAttribute('transform',`translate(${b.x} ${b.y-2}) rotate(${tilt?Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI:0}) scale(${k})`)}
+function sea(c){draw(pC,c,L.c);stC.classList.toggle('blow',c>L.c0+20);stC.classList.toggle('back',c>=L.port-4);
+  $('ship').style.opacity=c>L.c0?1:0;ride($('ship'),pC,clamp(c,L.c0,L.port),L.sc)}
+function road(c){draw(pD,c,L.d);const got=c>=L.car-46*L.sc;stD.classList.toggle('back',c>=L.park-4);
+  $('man').style.opacity=c>L.d0&&!got?1:0;$('drv').style.opacity=got?1:0;ride($('man'),pD,Math.max(L.d0,c),L.sc,false);ride($('car'),pD,clamp(c,L.car,L.park),L.sc)}
+
+function film(v,ready,t,go){
+  const vh=innerHeight;if(ready)v.cur=v.el.getBoundingClientRect().bottom<0?v.len:go(v.cur,atY(v,vh*.8-v.el.getBoundingClientRect().top),.09);
+  draw(v.p,v.cur,v.len);v.frame?.classList.toggle('on',ready&&v.cur>=v.fr*.97)}
+const full=v=>v.cur>v.len-6;
+
+function tick(t){
+  const vh=innerHeight,dt=Math.min(50,t-seen)/16.7;seen=t;if(!born)born=t;
+  const go=(c,to,s)=>{const d=to-c;return Math.abs(d)<.5?to:c+d*(1-(1-s)**dt)};
+  const frozen=S==='dead'||S==='count';
+  if(!frozen){const p=clamp(scrollY/(vh*.4)),u=L.u*ease(clamp((t-born-300)/900));
+    cur.a=go(cur.a,u<L.u-1?u:L.u+(L.a-L.u)*p,.2);draw(pA,cur.a,L.a)}
+
+  // FlashMart
+  const rf=pinF.getBoundingClientRect(),end=L.q+L.sh;let e=t-tF;
+  if(F==='before'){
+    if(rf.bottom<vh*.3)setF('done',t);
+    else if(cur.a>L.a-6)cur.f=go(cur.f,end*clamp((vh*.55-rf.top)/(vh*1.4)),.16);
+    const sold=Math.round(500*clamp((cur.f-L.q0)/(L.q-L.q0)));
+    $('cF').textContent=sold+' sold';$('cF').style.opacity=sold?1:0;shutter(0);
+    draw(pQ,cur.f,L.q);draw(pH,cur.f-L.q,L.fo);
+    if(F==='before'&&cur.f>=end-2)setF('slam',t)}
+  if(F==='slam'){e=t-tF; // shutter drops, the queue bounces back, the count refuses to move
+    shutter(clamp((e-120)/130)**2);const s=(e-240)/1000;
+    if(s>0){stF.classList.add('shake');pQ.style.strokeDasharray='none';pQ.setAttribute('d',queue(s))}
+    draw(pH,L.sh+(L.fo-L.sh)*io(clamp((e-900)/800)),L.fo);
+    if(e>1700)setF('done',t)}
+  if(F==='done'){if(e<60||cur.f!==L.q+L.fo){cur.f=L.q+L.fo;pQ.setAttribute('d',queue())}
+    pQ.style.strokeDasharray='none';pQ.style.visibility='visible';$('cF').style.opacity=0;shutter(1);draw(pH,L.fo,L.fo)}
+  film(films[0],F==='done'&&!frozen||films[0].cur>0,t,frozen?c=>c:go);
+
+  // Sundown
+  const r=pinS.getBoundingClientRect(),ready=films[0].cur>films[0].len-6;
+  if(S==='before'){
+    if(r.bottom<vh*.3)setS('done',t); // flicked straight past: don't freeze the page behind them
+    if(ready)cur.b=go(cur.b,L.snap*clamp((vh*.55-r.top)/vh),.16);
+    if(S==='before'&&cur.b>=L.snap-2&&r.top<=2){setS('dead',t);stS.classList.add('jolt')}
+    draw(pB,cur.b,L.b)}
+  e=t-t0;
+  if(S==='dead'||S==='count'){ // 1.3s of nothing, then 38 seconds told in 1.5
+    draw(pB,L.snap-L.gap,L.b);
+    const f=clamp(e/420),drop=S==='dead'?f*f:1;bit.style.visibility='visible';
+    bit.setAttribute('transform',`translate(${L.mx+drop*14} ${L.my+L.fall*drop}) rotate(${drop*-28})`);
+    if(S==='dead'&&e>1300){stS.classList.remove('jolt');setS('count',t)}
+    else if(S==='count'){$('cS').textContent=Math.min(38,Math.floor(e/1500*38))+' seconds';if(e>1750)setS('back',t)}}
+  if(S==='back'){
+    const f=ease(clamp((t-t0)/260)); // the fallen piece jumps back, then the line goes on
+    if(f<1){bit.setAttribute('transform',`translate(${L.mx+14*(1-f)} ${L.my+L.fall*(1-f)}) rotate(${-28*(1-f)})`);draw(pB,L.snap-L.gap,L.b)}
+    else{bit.style.visibility='hidden';const k=clamp((t-t0-260)/1300);cur.b=L.snap+(L.b-L.snap)*io(k);draw(pB,cur.b,L.b);if(k===1)setS('done',t)}}
+  if(S==='done')draw(pB,L.b,L.b);
+  film(films[1],S==='done',t,go);
+
+  // the three short scenes share one rule: scroll draws them, and they never run backwards
+  const scene=(pin,c,len,ready)=>{const r=pin.getBoundingClientRect();
+    return !ready?c:r.bottom<vh*.3?len:go(c,Math.max(c,len*clamp((vh*.55-r.top)/(vh*1.15))),.12)};
+  sea(cur.c=scene(pinC,cur.c,L.c,full(films[1])));film(films[2],cur.c>=L.c-6,t,go);
+  road(cur.d=scene(pinD,cur.d,L.d,full(films[2])));film(films[3],cur.d>=L.d-6,t,go);
+  cur.m=scene(pinM,cur.m,L.m,full(films[3]));draw(pM,cur.m,L.m);stM.classList.toggle('back',cur.m>=L.tr*.985);
+  film(films[4],cur.m>=L.m-6,t,go);
+  if(!ran&&films[4].frame.classList.contains('on')&&$('log').getBoundingClientRect().top<vh*.75){ran=true;attack('quick')}
+  film(story,full(films[4]),t,go);
+  if(full(story)){const b=$('sign').getBoundingClientRect(),top=$('hi').getBoundingClientRect().top; // the signature writes itself once it is on screen
+    if(cur.s<L.s0-2)cur.s=go(cur.s,L.s0*clamp((vh*.8-top)/(b.top-top)),.14);
+    else if((b.top+b.bottom)/2<vh)cur.s=Math.min(L.s,cur.s+dt*(L.s-L.s0)/170);
+    draw(pS,cur.s,L.s)}
+  requestAnimationFrame(tick)}
+
+// MQOM terminal. "quick" is a JavaScript port of the script; "orig" is the script itself, in Python
+let ran=false,job=0,worker;
+const key=$('key'),log=$('log'),stat=$('stat'),wait=ms=>new Promise(r=>setTimeout(r,calm?0:ms)),hex=v=>v.toString(16).toUpperCase().padStart(2,'0');
+const blank=()=>{key.replaceChildren(...Array.from({length:48},()=>Object.assign(document.createElement('i'),{textContent:'??'})));log.replaceChildren()};blank();
+const hit=(i,v)=>{const c=key.children[i];c.textContent=v;c.className='hit'};
+function print(text,strong){const stick=log.scrollHeight-log.scrollTop-log.clientHeight<40,l=document.createElement(strong?'b':'span');l.textContent=text+'\n';log.append(l);if(stick)log.scrollTop=log.scrollHeight}
+const busy=(on,text='')=>{$('quick').disabled=$('orig').disabled=on;stat.textContent=text};
+async function* original(){
+  worker??=new Worker('python-worker.mjs',{type:'module'});
+  const lines=await new Promise((ok,no)=>{worker.onmessage=({data:d})=>d.status?stat.textContent=d.status:d.error?no(Error(d.error)):ok(d.lines);worker.onerror=e=>no(Error(e.message||'worker'));worker.postMessage(0)});
+  stat.textContent='demo/live_recovery_demo.py, unmodified';let at=0;
+  for(const t of lines){const b=/^\s*byte\s+(\d+):/.exec(t),v=/(?:best guess|chosen:) 0x(\w\w)/.exec(t);if(b)at=+b[1];
+    yield{t,head:/^\[|^  (MQOM|RESULT)/.test(t),rule:/^[-=]*$/.test(t),byte:v&&!t.includes('FLAGGED')?at:undefined,value:v?parseInt(v[1],16):0};
+    for(const f of t.matchAll(/coord (\d+) -> 0x(\w\w)/g))hit(+f[1],f[2])}}
+async function attack(kind){
+  const me=++job;ran=true;busy(true,kind==='orig'?'Starting Python.':'');blank();
+  try{for await(const l of kind==='orig'?original():MQOM.attack()){if(me!==job)return;
+      print(l.head&&kind!=='orig'?(log.childNodes.length?'\n':'')+l.t:l.t,l.head);if(l.byte!==undefined)hit(l.byte,hex(l.value));await wait(l.rule?0:l.head?420:l.byte!==undefined?75:200)}
+    busy(false,kind==='orig'?'That was demo/live_recovery_demo.py, unmodified.':'')}
+  catch(e){worker?.terminate();worker=undefined;print('Python could not start in this browser. The other button still works.');busy(false);console.error(e)}
+}
+$('quick').onclick=()=>attack('quick');$('orig').onclick=()=>attack('orig');
+
+// demo videos: a short silent loop until one is asked for, then the whole film with its controls, on the page
+// Driver-On-Call opens inside its own window on the page, once there is a demo copy to open
+{const fr=document.querySelector('.app'),b=fr.querySelector('.play'),url=fr.dataset.app;
+  if(!url){b.disabled=true;b.textContent='Live window coming soon'}
+  b.onclick=()=>{const f=document.createElement('iframe');f.title='Driver-On-Call, running live';f.src=url;f.allow='geolocation';f.onload=()=>fr.classList.remove('waking');fr.append(f);fr.classList.add('live','waking')}}
+document.querySelectorAll('.frame video').forEach(v=>{
+  const fr=v.parentElement,from=+v.dataset.from,live=()=>fr.classList.contains('live');
+  v.addEventListener('timeupdate',()=>{if(!live()&&v.currentTime>=+v.dataset.to)v.currentTime=from});
+  const vis=new IntersectionObserver(([x])=>{
+    if(!x.isIntersecting)v.pause();else if(!calm&&!live()){if(v.currentTime<from)v.currentTime=from;v.play().catch(()=>{})}},{threshold:.35});vis.observe(fr);
+  fr.querySelector('.play').onclick=()=>{fr.classList.add('live');v.controls=true;v.muted=false;v.currentTime=0;v.play().catch(()=>{});v.focus()}});
+
+function still(){draw(pA,L.a,L.a);setF('done',0);shutter(1);draw(pQ,L.q,L.q);draw(pH,L.fo,L.fo);draw(pB,L.b,L.b);setS('done',0);draw(pM,L.m,L.m);stM.classList.add('back');sea(L.c);road(L.d);draw(pS,L.s,L.s);[...films,story].forEach(v=>{draw(v.p,v.len,v.len);v.frame?.classList.add('on')})}
+if(calm)for(const[p,s]of[[pinF,stF],[pinS,stS],[pinC,stC],[pinD,stD],[pinM,stM]]){p.style.height='auto';s.style.position='relative'}
+const fit=()=>{layout();if(calm)still()};fit();
+const ro=new ResizeObserver(fit);ro.observe(B);ro.observe(stF);document.fonts?.ready.then(fit);
+if(!calm)requestAnimationFrame(tick);
+}</script></body></html>
