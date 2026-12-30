@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 #bar b{font-weight:800;margin-right:auto;white-space:nowrap}#bar a{text-decoration:none;padding:12px 0}#bar a:hover{text-decoration:underline}
 @media(max-width:600px){#bar{padding:0 var(--g);gap:8px;font-size:clamp(13px,3.9vw,15px);justify-content:space-between}#bar b{display:none}}
 #top{height:100vh;height:100svh;min-height:560px;padding:16vh calc(var(--g) + 14px) 0}
-h1{font-size:clamp(66px,17vw,230px);display:inline-block;margin-left:-.04em}
+h1{font-size:clamp(54px,17vw,230px);display:inline-block;margin-left:-.04em}
 #intro{margin-top:clamp(40px,7vh,72px)}#intro p:first-child{font-size:clamp(23px,2.7vw,36px);line-height:1.2;max-width:20em;font-weight:500}#intro p+p{margin-top:14px;color:var(--soft)}
 
 .pin{height:270vh}
@@ -81,7 +81,7 @@ h2{font-size:clamp(44px,7vw,96px)}
 .shot img{position:static;width:100%;height:100%;border-radius:0;background:none;object-position:top}
 .frame.app .play:disabled{background:#4a4a4a;cursor:default}.frame.app .play:disabled::before{display:none}
 #wake{inset:auto 24px 24px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 20px;font-size:16px;width:fit-content;display:none}.waking #wake{display:block}
-@media(max-width:600px){.frame.app{aspect-ratio:auto;height:min(620px,78svh)}}
+@media(max-width:600px){.frame.app{aspect-ratio:auto;height:min(640px,80svh)}#filmD{padding-left:14px}#filmD .shot,#filmD iframe{inset:5px;width:calc(100% - 10px);height:calc(100% - 10px)}#filmD .cap{padding-left:26px}}
 #about{padding:clamp(60px,12vh,120px) calc(var(--g) + 14px) 10vh}
 .big{font-size:clamp(23px,2.7vw,36px);line-height:1.25;font-weight:500;max-width:24em;margin-top:28px;letter-spacing:-.01em}
 h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
@@ -92,7 +92,7 @@ h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.02
 #stack{margin:28px 0 0;max-width:900px}#stack div{display:grid;grid-template-columns:11em 1fr;gap:4px 24px;padding:14px 0;border-top:1px solid #dcdcdc}#stack dt{font-weight:800}#stack dd{margin:0}
 @media(max-width:600px){#stack div{grid-template-columns:1fr}}
 #hi{padding:clamp(60px,14vh,140px) calc(var(--g) + 14px) 12vh}
-#hi .mail{display:inline-block;font-weight:800;font-size:clamp(23px,4.4vw,62px);letter-spacing:-.035em;line-height:1.1;margin-top:26px;text-underline-offset:.16em}
+#hi .mail{display:inline-block;font-weight:800;font-size:clamp(min(23px,6.1vw),4.4vw,62px);letter-spacing:-.035em;line-height:1.1;margin-top:26px;text-underline-offset:.16em}
 #hi .links{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 28px}
 #sign{width:min(100%,760px);aspect-ratio:2.25;margin-top:clamp(50px,10vh,110px)}
 button{font:500 17px/1 inherit;font-family:inherit;margin-top:22px;padding:15px 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;cursor:pointer}
@@ -174,9 +174,9 @@ button:hover{background:#3a3a3a}
 
 <section class="film" id="filmD">
   <svg aria-hidden="true"><path class="ln"/></svg>
-  <!-- put the demo copy's address in data-app and the button starts it in this window -->
-  <div class="frame app" data-app=""><picture class="shot"><source media="(max-width:600px)" srcset="driveroncall-phone.jpg"><img src="driveroncall.jpg" alt="The Driver-On-Call home page, listing drivers who are free nearby"></picture><div id="wake" role="status">Waking the app up. This can take a minute.</div><button class="play">Try it live</button></div>
-  <p class="cap">React, Tailwind, Node, Express, SQLite. <a href="https://github.com/akshxnsh/driver-on-call">See the code</a></p>
+  <!-- data-app is a separate demo copy with sample accounts; the button starts it in this window -->
+  <div class="frame app" data-app="https://try-driveroncall.onrender.com/login"><picture class="shot"><source media="(max-width:600px)" srcset="driveroncall-phone.jpg"><img src="driveroncall.jpg" alt="The Driver-On-Call home page, listing drivers who are free nearby"></picture><div id="wake" role="status">Waking the app up. This can take a minute.</div><button class="play">Try it live</button></div>
+  <p class="cap">Pick a sample account, then search for MG Road, Bengaluru. Every visitor shares the same sample data, so don't type in real details. <a href="https://try-driveroncall.onrender.com/login" target="_blank" rel="noopener">Open it in a full tab</a><br>React, Tailwind, Node, Express, SQLite. <a href="https://github.com/akshxnsh/driver-on-call">See the code</a></p>
 </section>
 
 <section class="pin short" id="pinM"><div class="stage" id="stM">
@@ -427,7 +427,8 @@ $('quick').onclick=()=>attack('quick');$('orig').onclick=()=>attack('orig');
 // Driver-On-Call opens inside its own window on the page, once there is a demo copy to open
 {const fr=document.querySelector('.app'),b=fr.querySelector('.play'),url=fr.dataset.app;
   if(!url){b.disabled=true;b.textContent='Live window coming soon'}
-  b.onclick=()=>{const f=document.createElement('iframe');f.title='Driver-On-Call, running live';f.src=url;f.allow='geolocation';f.onload=()=>fr.classList.remove('waking');fr.append(f);fr.classList.add('live','waking')}}
+  else fetch(new URL('/api/health',url),{mode:'no-cors'}).catch(()=>{}); // the free server sleeps, so wake it while they read
+  b.onclick=()=>{const f=document.createElement('iframe');f.title='Driver-On-Call, running live';f.src=url;f.onload=()=>fr.classList.remove('waking');fr.append(f);fr.classList.add('live','waking')}}
 document.querySelectorAll('.frame video').forEach(v=>{
   const fr=v.parentElement,from=+v.dataset.from,live=()=>fr.classList.contains('live');
   v.addEventListener('timeupdate',()=>{if(!live()&&v.currentTime>=+v.dataset.to)v.currentTime=from});
