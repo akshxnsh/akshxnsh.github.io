@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -80 620 620'%3E%3Cpath d='M145 262Q145 277 197 290Q227 297 270 301Q216 253 164 253Q145 253 145 262ZM374 416Q386 416 434 321Q369 322 353 322Q337 322 308 321Q342 362 364 408Q367 416 374 416ZM555 25Q536 25 504 66Q472 107 420 181Q367 256 322 305Q363 306 393 306Q423 306 442 305Q483 224 522 134Q561 44 561 30Q561 25 555 25ZM473 304L593 295Q598 295 598 300Q598 304 590 309Q582 315 560 316Q537 318 464 320Q405 435 381 435Q365 435 358 420Q333 369 298 330L282 346Q196 426 82 426Q53 426 32 422Q10 418 10 410Q10 405 16 405Q20 405 26 407Q44 414 92 414Q178 414 255 346Q282 320 283 320Q229 316 192 305Q126 287 126 261Q126 253 135 247Q145 241 160 241Q229 241 291 303Q296 303 298 304Q350 248 424 146Q450 111 476 78Q530 10 565 10Q588 10 588 30Q588 43 550 133Q513 224 473 304Z' fill='%23ff4a1c' stroke='%23ff4a1c' stroke-width='26' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 19H9L14 5 20 28 24 19H30' fill='none' stroke='%23ff4a1c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>Akshansh Singh</title>
 <meta name="description" content="Akshansh Singh. I build software that holds up when things go wrong. Projects with demos you can watch and run on the page.">
 <meta property="og:title" content="Akshansh Singh"><meta property="og:description" content="I build software that holds up when things go wrong."><meta property="og:type" content="website"><meta property="og:url" content="https://akshxnsh.github.io/">
@@ -20,14 +20,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 
 #bar{position:sticky;top:0;z-index:5;height:52px;margin-bottom:-52px;background:#fff;display:flex;align-items:center;gap:clamp(16px,2.4vw,30px);padding:0 calc(var(--g) + 14px);font-size:16px;font-weight:500}
 #home{position:relative;margin-right:auto;display:flex;align-items:center;min-width:34px;min-height:44px}#bar #home:hover{text-decoration:none}
-#defs{position:absolute;width:0;height:0}.sig{fill:var(--line);stroke:var(--line)}.pen{fill:none;stroke:#fff;stroke-width:42;stroke-linecap:round;stroke-linejoin:round}
-#home{width:clamp(66px,25vw,132px)}#home svg{inset:auto;left:0;top:50%;width:100%;height:auto;aspect-ratio:1800/436;margin-top:calc(clamp(66px,25vw,132px)*-.128);transform-origin:0 50%}
-.js #sigA .pen{stroke-dasharray:8252;animation:sign 1.9s .25s ease-in-out both}@keyframes sign{from{stroke-dashoffset:8252}to{stroke-dashoffset:0}}
-#sign{position:relative}.js #sigB .pen{stroke-dasharray:0 99999}
+#home svg{inset:auto;left:-2px;top:50%;width:clamp(58px,16vw,88px);height:auto;aspect-ratio:110/38;transform-origin:0 50%;margin-top:calc(clamp(58px,16vw,88px)*-.21)}#home .ln{stroke-width:4.6}
+.js #home .ln{stroke-dasharray:1 2;animation:beat 1.1s .3s ease-in-out both}@keyframes beat{from{stroke-dashoffset:1;visibility:hidden}1%{visibility:visible}to{stroke-dashoffset:0}}
+.js #hi .mail{text-decoration:none}
 #mini{font-weight:800;font-size:20px;line-height:1;letter-spacing:-.035em;white-space:nowrap;margin-left:-.04em}
 .js #mini{opacity:0}.js #bar.in #mini{opacity:1}html:not(.js) #home svg,.calm #home svg{display:none}.js.calm #mini{opacity:1}
 #name{position:relative;z-index:6;transform-origin:0 0;pointer-events:none}#bar a{text-decoration:none;padding:12px 0}#bar a:hover{text-decoration:underline}
-@media(max-width:600px){#bar{padding:0 calc(var(--g) - 8px) 0 var(--g);gap:clamp(6px,2.6vw,14px);font-size:clamp(12.5px,3.4vw,15px)}#bar #home{width:20.5vw}#home svg{margin-top:-2.6vw}#mini{font-size:clamp(13px,4.2vw,19px)}#bar .wide{display:none}}
+@media(max-width:600px){#bar{padding:0 calc(var(--g) - 8px) 0 var(--g);gap:clamp(6px,2.6vw,14px);font-size:clamp(12.5px,3.4vw,15px)}#bar #home{width:20.5vw}#mini{font-size:clamp(13px,4.2vw,19px)}#bar .wide{display:none}}
 #top{height:100vh;height:100svh;min-height:560px;padding:16vh calc(var(--g) + 14px) 0}
 h1{font-size:clamp(54px,17vw,230px);display:inline-block;margin-left:-.04em}
 #intro{margin-top:clamp(40px,7vh,72px)}#intro p:first-child{font-size:clamp(23px,2.7vw,36px);line-height:1.2;max-width:20em;font-weight:500}#intro p+p{margin-top:14px;color:var(--soft)}
@@ -101,10 +100,9 @@ h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.02
 .stop{margin-top:clamp(56px,9vh,88px);max-width:36em}.stop p{margin-top:8px}.stop .when{color:var(--soft)}
 #stack{margin:28px 0 0;max-width:900px}#stack div{display:grid;grid-template-columns:11em 1fr;gap:4px 24px;padding:14px 0;border-top:1px solid #dcdcdc}#stack dt{font-weight:800}#stack dd{margin:0}
 @media(max-width:600px){#stack div{grid-template-columns:1fr}}
-#hi{padding:clamp(60px,14vh,140px) calc(var(--g) + 14px) 12vh}
+#hi{padding:clamp(60px,14vh,140px) calc(var(--g) + 14px)  calc(12vh + 110px)}
 #hi .mail{display:inline-block;font-weight:800;font-size:clamp(min(23px,6.1vw),4.4vw,62px);letter-spacing:-.035em;line-height:1.1;margin-top:26px;text-underline-offset:.16em}
 #hi h2{max-width:10.5em;text-wrap:balance}#hi .ask{margin-top:24px;max-width:26em;font-size:clamp(19px,1.9vw,26px);line-height:1.35}
-#sign{width:min(100%,760px);aspect-ratio:1800/436;margin-top:clamp(50px,10vh,110px)}
 button{font:500 17px/1 inherit;font-family:inherit;margin-top:22px;padding:15px 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;cursor:pointer}
 button:hover{background:#3a3a3a}
 @media(max-width:600px){.frame .play.up{inset:18px 18px auto auto}.frame .play:not(.up){inset:auto auto 18px 18px}.frame .play{padding:11px 14px;font-size:13px}}
@@ -113,8 +111,7 @@ button:hover{background:#3a3a3a}
 </style></head><body>
 <script>document.documentElement.classList.add('js')</script>
 
-<svg id="defs" width="0" height="0" aria-hidden="true"><defs><path id="sigO" d="M145 262Q145 277 197 290Q227 297 270 301Q216 253 164 253Q145 253 145 262ZM374 416Q386 416 434 321Q369 322 353 322Q337 322 308 321Q342 362 364 408Q367 416 374 416ZM555 25Q536 25 504 66Q472 107 420 181Q367 256 322 305Q363 306 393 306Q423 306 442 305Q483 224 522 134Q561 44 561 30Q561 25 555 25ZM473 304L593 295Q598 295 598 300Q598 304 590 309Q582 315 560 316Q537 318 464 320Q405 435 381 435Q365 435 358 420Q333 369 298 330L282 346Q196 426 82 426Q53 426 32 422Q10 418 10 410Q10 405 16 405Q20 405 26 407Q44 414 92 414Q178 414 255 346Q282 320 283 320Q229 316 192 305Q126 287 126 261Q126 253 135 247Q145 241 160 241Q229 241 291 303Q296 303 298 304Q350 248 424 146Q450 111 476 78Q530 10 565 10Q588 10 588 30Q588 43 550 133Q513 224 473 304ZM724 258Q724 253 717 253Q710 253 688 268Q667 283 649 299L633 314Q633 315 636 315Q642 315 644 324Q645 333 650 333Q665 333 694 303Q724 272 724 258ZM779 324Q783 322 786 322Q790 322 790 326L790 327Q744 367 699 396Q664 422 643 422Q622 422 614 406Q605 390 605 373Q605 356 609 350Q612 344 612 342Q612 341 609 341Q604 341 573 381Q542 420 539 420Q536 420 532 418Q529 416 529 413Q529 409 538 396Q546 383 592 318Q638 253 640 250Q642 247 642 246Q642 245 640 245Q638 245 637 246Q636 246 619 257Q583 282 569 282Q555 282 555 271Q555 262 561 255Q567 248 575 248Q578 248 581 256Q583 264 588 264Q593 264 601 260Q608 256 616 250Q624 244 634 236Q644 227 651 222Q670 204 674 200Q685 182 757 94Q766 83 774 83Q782 83 782 87Q782 92 779 95Q777 99 736 151Q696 204 655 258Q614 313 614 316Q614 320 616 320Q625 311 639 297Q652 283 685 261Q718 238 738 238Q757 238 757 248Q757 267 712 305Q668 342 651 342L640 340Q634 340 631 349Q627 358 627 370Q627 405 654 405Q668 405 685 394Q722 371 764 336L779 324ZM893 324Q898 322 901 322Q904 322 904 326L904 327Q860 364 810 397Q761 430 748 430Q734 430 725 425Q716 420 716 414Q716 408 720 403Q723 399 726 399Q729 399 736 408Q742 417 749 417Q762 417 770 389Q777 360 777 350Q777 339 776 339Q774 339 773 340L756 353L754 345Q790 316 796 306Q800 297 806 297Q810 297 810 300Q810 303 806 312Q802 322 795 355Q789 389 789 394Q789 399 792 399Q832 374 877 337L893 324ZM1081 324Q1085 321 1089 321Q1092 321 1092 324L1092 326Q1047 364 1003 394Q959 428 942 428Q925 428 925 414Q925 399 947 363Q969 327 969 325Q969 322 966 322Q959 322 920 355Q882 389 853 417Q842 427 838 427Q833 427 833 420Q833 414 841 404L1043 97Q1049 87 1060 87Q1070 87 1070 94Q1070 98 1067 102Q1064 107 1028 158Q992 208 987 218Q981 227 936 294Q892 361 889 365Q886 368 886 371Q886 373 888 373Q890 373 891 372Q910 354 942 329Q974 305 986 305Q990 305 994 308Q997 311 997 318Q997 326 975 358Q952 390 952 399Q952 409 958 409Q964 409 989 393Q1032 364 1069 334L1081 324ZM1140 351Q1137 351 1137 348Q1137 346 1141 342Q1160 327 1160 314Q1160 306 1145 305Q1119 305 1083 342Q1047 379 1047 398Q1047 404 1054 404Q1062 404 1074 394Q1085 388 1115 360Q1122 353 1128 353Q1136 353 1136 360Q1136 363 1134 365Q1133 367 1128 372Q1123 378 1120 382Q1110 397 1110 402Q1110 414 1119 414Q1131 414 1164 391Q1198 369 1226 346L1254 324Q1258 322 1261 322Q1264 322 1264 326L1264 327Q1220 364 1171 397Q1121 430 1106 430Q1087 430 1087 411Q1087 406 1089 402Q1090 398 1090 396Q1090 394 1089 394Q1088 394 1067 409Q1047 425 1031 425Q1016 425 1016 409Q1016 393 1038 365Q1059 338 1096 315Q1132 293 1167 293Q1175 293 1180 297Q1186 301 1186 309Q1186 318 1169 334Q1152 351 1140 351ZM1488 326Q1366 428 1337 428Q1321 428 1321 414Q1321 400 1333 381Q1345 362 1358 347Q1370 333 1370 330Q1370 327 1369 327Q1315 363 1305 371Q1295 379 1272 397Q1249 416 1242 420Q1235 425 1227 425Q1219 425 1219 418Q1219 410 1251 367Q1282 324 1282 319Q1282 318 1280 318Q1278 318 1230 353L1228 345Q1269 312 1284 303Q1298 293 1307 293Q1316 293 1316 302Q1316 308 1283 349Q1251 390 1251 394Q1251 397 1253 397Q1255 397 1319 350Q1382 304 1396 304Q1400 304 1404 307Q1408 310 1408 313Q1408 320 1377 359Q1347 398 1347 403Q1347 408 1354 408Q1361 408 1385 393Q1428 364 1465 334L1477 324Q1481 321 1485 321Q1488 321 1488 324L1488 326ZM1591 324Q1596 322 1599 322Q1602 322 1602 326L1602 327Q1558 364 1508 397Q1459 430 1445 430Q1432 430 1423 425Q1414 420 1414 414Q1414 408 1418 403Q1421 399 1424 399Q1427 399 1434 408Q1440 417 1447 417Q1460 417 1467 389Q1475 360 1475 350Q1475 339 1473 339Q1472 339 1471 340L1454 353L1452 345Q1488 316 1494 306Q1497 297 1504 297Q1508 297 1508 300Q1508 303 1504 312Q1500 322 1493 355Q1486 389 1486 394Q1486 399 1489 399Q1530 374 1575 337L1591 324ZM1779 324Q1783 321 1787 321Q1790 321 1790 324L1790 326Q1744 364 1700 394Q1656 428 1639 428Q1622 428 1622 414Q1622 399 1644 363Q1666 327 1666 325Q1666 322 1664 322Q1656 322 1618 355Q1580 389 1551 417Q1540 427 1535 427Q1531 427 1531 420Q1531 414 1539 404L1740 97Q1747 87 1757 87Q1768 87 1768 94Q1768 98 1765 102Q1762 107 1726 158Q1690 208 1684 218Q1679 227 1634 294Q1589 361 1587 365Q1584 368 1584 371Q1584 373 1586 373Q1588 373 1589 372Q1607 354 1639 329Q1671 305 1684 305Q1688 305 1692 308Q1695 311 1695 318Q1695 326 1673 358Q1650 390 1650 399Q1650 409 1656 409Q1662 409 1687 393Q1730 364 1766 334L1779 324Z"/><path id="sigC" d="M15 409L39 417L59 419L131 416L188 399L240 369L273 341L294 317L312 309L316 296L381 218L501 57L534 26L562 17L569 20L572 28L564 63L519 172L463 291L460 306L445 316L443 331L399 406L387 420L377 424L362 417L337 371L304 326L289 311L278 309L273 295L256 281L233 266L197 251L172 247L154 247L141 251L136 260L139 272L160 286L225 304L286 310L294 316L312 310L330 313L441 312L446 317L460 306L465 311L508 310L566 306L591 299L597 300L607 310L647 253L650 237L632 242L594 267L571 269L571 258L571 269L586 269L606 261L636 240L652 238L774 89L681 206L650 237L647 253L609 306L603 328L591 338L537 411L598 331L628 329L627 317L633 307L684 265L714 248L731 247L736 252L744 249L736 253L727 277L702 304L677 325L657 336L644 336L629 328L622 332L616 379L622 399L632 409L641 412L655 411L682 401L724 373L770 336L787 334L805 300L786 335L778 402L756 421L745 423L733 419L725 410L739 422L756 421L766 415L777 402L785 404L799 399L868 349L885 347L898 333L1012 160L1059 95L1035 126L898 333L883 349L876 375L839 418L876 375L879 378L892 375L923 347L963 318L974 317L978 321L983 318L943 389L939 411L942 415L950 416L972 409L1026 372L1039 374L1097 320L1123 305L1148 299L1164 300L1170 307L1165 325L1154 338L1140 348L1165 325L1170 310L1166 301L1139 300L1106 314L1079 334L1039 374L1033 403L1035 410L1058 408L1088 389L1099 390L1128 359L1098 389L1099 413L1105 420L1131 415L1188 380L1275 314L1287 310L1292 313L1307 300L1291 314L1284 334L1248 382L1241 403L1228 417L1240 404L1258 400L1364 323L1376 321L1381 326L1395 314L1381 326L1376 342L1339 390L1335 413L1338 416L1348 415L1364 411L1380 402L1469 335L1485 334L1503 300L1484 335L1477 402L1454 421L1443 423L1431 419L1423 412L1423 405L1423 412L1431 419L1443 423L1454 421L1476 401L1479 404L1492 402L1567 348L1582 348L1598 330L1707 164L1757 95L1707 164L1598 330L1582 347L1573 376L1534 422L1573 376L1580 378L1590 375L1622 346L1661 318L1672 317L1676 321L1681 318L1641 388L1637 411L1644 416L1662 413L1676 405L1786 323"/></defs></svg>
-<nav id="bar" aria-label="Links"><a id="home" href="#top" aria-label="Akshansh, back to the top"><svg class="sig" id="sigA" viewBox="0 0 1800 436" aria-hidden="true"><mask id="sigAM" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1840" height="480"><use href="#sigC" class="pen"/></mask><use href="#sigO" mask="url(#sigAM)" stroke-width="9"/></svg><b id="mini">Akshansh</b></a><a href="Akshansh_Singh_Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="https://github.com/akshxnsh">GitHub</a><a href="https://www.linkedin.com/in/akshanshsingh27">LinkedIn</a><a href="https://leetcode.com/u/BroCode_27/">LeetCode</a><a class="wide" href="mailto:akshxnsh27.dev@gmail.com">Email</a></nav>
+<nav id="bar" aria-label="Links"><a id="home" href="#top" aria-label="Akshansh, back to the top"><svg viewBox="0 0 110 38" aria-hidden="true"><path class="ln" pathLength="1" d="M2 24H40L51 4 64 34 72 24H108"/></svg><b id="mini">Akshansh</b></a><a href="Akshansh_Singh_Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="https://github.com/akshxnsh">GitHub</a><a href="https://www.linkedin.com/in/akshanshsingh27">LinkedIn</a><a href="https://leetcode.com/u/BroCode_27/">LeetCode</a><a class="wide" href="mailto:akshxnsh27.dev@gmail.com">Email</a></nav>
 
 <section id="top">
   <svg aria-hidden="true"><path class="ln" id="pA"/></svg>
@@ -232,7 +229,6 @@ button:hover{background:#3a3a3a}
   <h2>Let's build something hard to break.</h2>
   <p class="ask">Got an idea, a tricky problem or a team that needs one more? Write to me.</p>
   <a class="mail" href="mailto:akshxnsh27.dev@gmail.com">akshxnsh27.dev@gmail.com</a>
-  <div id="sign" role="img" aria-label="Akshansh, signed by the line"><svg class="sig" id="sigB" viewBox="0 0 1800 436" aria-hidden="true"><mask id="sigBM" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1840" height="480"><use href="#sigC" class="pen"/></mask><use href="#sigO" mask="url(#sigBM)" stroke-width="3"/></svg></div>
 </section>
 
 <script src="mqom.js"></script>
@@ -243,12 +239,16 @@ if(calm)document.documentElement.classList.add('calm');
 const icon=document.querySelector('#home svg'),pA=$('pA'),pB=$('pB'),pQ=$('pQ'),pH=$('pH'),bit=$('bit'),stF=$('stF'),stS=$('stS'),pinF=$('pinF'),pinS=$('pinS'),pM=$('pM'),pinM=$('pinM'),stM=$('stM');
 const pC=$('pC'),pD=$('pD'),pinC=$('pinC'),stC=$('stC'),pinD=$('pinD'),stD=$('stD'),pS=document.querySelector('#hi .ln'),pT=document.querySelector('#about .ln');
 const films=['film1','film2','filmC','filmD','film3'].map(i=>{const el=$(i);return{el,p:el.querySelector('.ln'),frame:el.querySelector('.frame'),cap:el.querySelector('.cap'),cur:0}});
-const SIG=8252;
 const L={},cur={a:0,f:0,b:0,c:0,d:0,m:0,s:0},story={el:$('about'),p:pT,cur:0};let F='before',S='before',tF=0,t0=0,born=0,seen=0;
 bit.style.visibility='hidden';
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=t=>1-(1-t)**3,io=k=>k<.5?2*k*k:1-(2-2*k)**2/2;
 const box=(el,p)=>{const a=el.getBoundingClientRect(),b=p.getBoundingClientRect();return{l:a.left-b.left,t:a.top-b.top,r:a.right-b.left,b:a.bottom-b.top}};
-const pen=document.querySelector('#sigB .pen'),sign=c=>{draw(pS,Math.min(c,L.s1),L.s1);pen.style.strokeDasharray=`${Math.max(0,c-L.s1)/L.sk} 99999`;pen.style.visibility=c>L.s1?'visible':'hidden'};
+// the last beat: the line pulses once below the email, then rises and settles into its underline
+const beat=k=>{const{lx,x,xr,y,a,q}=L.h,Y=y+(a+24)*Math.max(0,k.y),m=(x+xr)/2,w=a*.5;
+  return`M${lx} 0V${Y-q}Q${lx} ${Y} ${lx+q} ${Y}H${m-w}L${m-w*.35} ${Y-a*k.a}L${m+w*.4} ${Y+a*.45*k.a}L${m+w*.8} ${Y}H${xr}`};
+let tE=0;
+function last(t){if(cur.s<L.s-1){draw(pS,cur.s,L.s);return}
+  if(!tE)tE=t;const u=clamp((t-tE-180)/1300);pS.setAttribute('d',beat({y:1-io(clamp(u*1.5)),a:u===1?0:Math.exp(-4.5*u)*Math.cos(11*u)}));pS.style.strokeDasharray='none';pS.style.visibility='visible'}
 const draw=(p,len,total)=>{p.style.strokeDasharray=`${Math.max(0,len)} ${total+50}`;p.style.visibility=len>.5?'visible':'hidden'};
 const measure=(p,d)=>{p.setAttribute('d',d);return p.getTotalLength()};
 
@@ -326,8 +326,8 @@ function layout(){
     for(const h of v.el.querySelectorAll('h3')){const b=box(h,v.el);d+=`V${(b.t+b.b)/2}a${r} ${r} 0 0 0 ${2*r} 0a${r} ${r} 0 0 0 ${-2*r} 0`}
     v.len=measure(v.p,d+`V${FH}`);v.t=[];let m=0;for(let j=0;j<=240;j++)v.t.push(m=Math.max(m,v.p.getPointAtLength(v.len*j/240).y))}
   // contact: the line signs the name
-  {const b=box($('sign'),$('hi')),k=(b.r-b.l)/1800,y=b.t+417*k,x=b.l+58*k,q=Math.min(60,b.l-lx+14),d=`M${lx} 0V${y-q}`;
-    L.s0=measure(pS,d);L.s1=measure(pS,d+`C${lx} ${y-q*.35} ${lx+(x-lx)*.35} ${y} ${x} ${y}`);L.s=L.s1+SIG*k;L.sk=k}
+  {const b=box(document.querySelector('.mail'),$('hi')),a=clamp(W*.13,54,96),q=Math.min(26,b.l-lx);L.h={lx,x:b.l,xr:b.r,y:b.b+7,a,q};
+    L.s0=measure(pS,`M${lx} 0V${b.b+7+a+24-q}`);L.s=measure(pS,beat({y:1,a:1}))}
   // videos: down the right margin, round the frame, then on
   films.forEach((v,i)=>{const f=box(v.frame,v.el),cb=box(v.cap,v.el).b,o=12,FH=v.el.clientHeight,y1=Math.max(f.b+30,cb-10);
     let d=`M${rx} 0V${f.t-o}Q${rx} ${f.t} ${rx-o} ${f.t}H${f.l+o}Q${f.l} ${f.t} ${f.l} ${f.t+o}V${f.b-o}Q${f.l} ${f.b} ${f.l+o} ${f.b}H${rx-o}Q${rx} ${f.b} ${rx} ${f.b-o}V${f.t-o}`;v.fe=measure(v.p,d);d+=`V${y1}`;
@@ -415,10 +415,10 @@ function tick(t){
   film(films[4],cur.m>=L.m-6,t,go);
   if(!ran&&films[4].frame.classList.contains('on')&&$('log').getBoundingClientRect().top<vh*.75){ran=true;attack('quick')}
   film(story,full(films[4]),t,go);
-  if(full(story)){const b=$('sign').getBoundingClientRect(),top=$('hi').getBoundingClientRect().top; // the signature writes itself once it is on screen
-    if(cur.s<L.s0-2)cur.s=go(cur.s,L.s0*clamp((vh*.8-top)/(b.top-top)),.14);
-    else if((b.top+b.bottom)/2<vh)cur.s=Math.min(L.s,cur.s+dt*(L.s-L.s0)/190);
-    sign(cur.s)}
+  if(full(story)){const b=document.querySelector('.mail').getBoundingClientRect(),top=$('hi').getBoundingClientRect().top; // the last beat plays once the email is on screen
+    if(b.bottom+L.h.a+30<vh)cur.s=Math.min(L.s,cur.s+dt*L.s/75);
+    else if(cur.s<L.s0)cur.s=go(cur.s,L.s0*clamp((vh*.85-top)/(b.bottom-top+L.h.a)),.14);
+    last(t)}
   requestAnimationFrame(tick)}
 
 // MQOM terminal. "quick" is a JavaScript port of the script; "orig" is the script itself, in Python
@@ -457,7 +457,7 @@ document.querySelectorAll('.frame video').forEach(v=>{
     if(!x.isIntersecting)v.pause();else if(!calm&&!live()){if(v.currentTime<from)v.currentTime=from;v.play().catch(()=>{})}},{threshold:.35});vis.observe(fr);
   fr.querySelector('.play').onclick=()=>{fr.classList.add('live');v.controls=true;v.muted=false;v.currentTime=0;v.play().catch(()=>{});v.focus()}});
 
-function still(){draw(pA,L.a,L.a);setF('done',0);shutter(1);draw(pQ,L.q,L.q);draw(pH,L.fo,L.fo);draw(pB,L.b,L.b);setS('done',0);draw(pM,L.m,L.m);stM.classList.add('back');sea(L.c);road(L.d);sign(L.s);[...films,story].forEach(v=>{draw(v.p,v.len,v.len);v.frame?.classList.add('on')})}
+function still(){draw(pA,L.a,L.a);setF('done',0);shutter(1);draw(pQ,L.q,L.q);draw(pH,L.fo,L.fo);draw(pB,L.b,L.b);setS('done',0);draw(pM,L.m,L.m);stM.classList.add('back');sea(L.c);road(L.d);pS.setAttribute('d',beat({y:0,a:0}));pS.style.visibility='visible';[...films,story].forEach(v=>{draw(v.p,v.len,v.len);v.frame?.classList.add('on')})}
 if(calm)for(const[p,s]of[[pinF,stF],[pinS,stS],[pinC,stC],[pinD,stD],[pinM,stM]]){p.style.height='auto';s.style.position='relative'}
 const fit=()=>{layout();if(calm)still()};fit();
 const ro=new ResizeObserver(fit);ro.observe(B);ro.observe(stF);document.fonts?.ready.then(fit);
