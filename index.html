@@ -96,7 +96,8 @@ section .frame video,section .frame .term,section .frame .shot,section .frame if
 h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
 .me{display:grid;grid-template-columns:1fr minmax(0,clamp(380px,33.5vw,540px));gap:40px;align-items:end}#face{position:relative;z-index:1;width:100%;height:auto;display:block}
 @media(max-width:980px){.me{grid-template-columns:1fr;gap:0}#face{grid-row:1;width:min(100%,400px);margin:0 auto}.me>div{margin-top:52px}}
-@media(min-width:981px){.me>div{padding-bottom:34px}.me .big{margin-top:20px;font-size:clamp(22px,2.2vw,34px);max-width:25em}}
+@media(min-width:981px){.me>div{padding-bottom:34px}.me .big{margin-top:20px;font-size:clamp(25px,2.7vw,42px);line-height:1.2;max-width:19em}}
+.story{margin-top:clamp(36px,6vh,60px);max-width:36em;font-size:clamp(18px,1.65vw,23px)}.story p+p{margin-top:1em}
 .stop{margin-top:clamp(56px,9vh,88px);max-width:36em}.stop p{margin-top:8px}.stop .when{color:var(--soft)}
 #stack{margin:28px 0 0;max-width:900px}#stack div{display:grid;grid-template-columns:11em 1fr;gap:4px 24px;padding:14px 0;border-top:1px solid #dcdcdc}#stack dt{font-weight:800}#stack dd{margin:0}
 @media(max-width:600px){#stack div{grid-template-columns:1fr}}
@@ -208,8 +209,10 @@ button:hover{background:#3a3a3a}
 <section id="about">
   <svg aria-hidden="true"><path class="ln"/></svg>
   <div class="me"><div><h2>About me</h2>
-  <p class="big">I study computer science at LNMIIT, Jaipur, and graduate in 2027. I mostly build backends, the part of an app nobody notices until it breaks. So I try to break mine first: 5,000 buyers at once, the plug pulled halfway, the message queue down.</p></div>
+  <p class="big">Most people ask, “Does it work?” I like to ask, “What happens when it doesn’t?”</p></div>
   <img id="face" src="akshansh.webp" width="900" height="753" alt="Portrait of Akshansh Singh"></div>
+  <div class="story"><p>I'm Akshansh, a computer science student at LNMIIT Jaipur, graduating in 2027. I love the part of software most people never see: the backend that keeps an order correct, a payment safe and a system running on its worst day.</p>
+  <p>I've built inventory software at Maruti Suzuki, led a tech fest with a budget of over ₹30&nbsp;lakh, and recovered a secret key from a simulated attack on a post-quantum signature. What ties it together is curiosity: I like finding out how things break, then building them so they don't.</p></div>
   <div class="stop"><h3>Maruti Suzuki</h3><p class="when">Software Development Engineer Intern, June to July 2026</p><p>I built a dashboard for the IT operations team to manage its equipment, from the screens to the 15+ APIs behind them. There are 5+ roles, and each can only do what it's allowed to. It cut the manual work by 40%, and the way I split up the backend made new features take 30% less effort to add.</p></div>
   <div class="stop"><h3>Plinth</h3><p class="when">Convenor of LNMIIT's annual tech fest, August 2025 to March 2026</p><p>A fest is a big system made of people. I kept 10+ teams working together, from events and logistics to hospitality and finance. I managed a budget of over ₹30&nbsp;lakh and planned where it went, and I raised over ₹5&nbsp;lakh in sponsorship by bringing companies on board.</p></div>
   <div class="stop"><h3>LNMIIT, Jaipur</h3><p class="when">B.Tech in Computer Science and Engineering, 2023 to 2027</p><p>Data structures and algorithms, databases, operating systems, and computer networks.</p></div>
