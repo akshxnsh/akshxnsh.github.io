@@ -90,6 +90,7 @@ section .frame video,section .frame .term,section .frame .shot,section .frame if
 .frame.app .play:disabled{background:#4a4a4a;cursor:default}.frame.app .play:disabled::before{display:none}
 #wake{inset:auto 24px 24px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 20px;font-size:16px;width:fit-content;display:none}.waking #wake{display:block}
 @media(max-width:600px){.frame.app{aspect-ratio:auto;height:min(640px,80svh)}#filmD{padding-left:14px}#filmD .cap{padding-left:26px}}
+.gh{display:inline-block;position:relative;top:-2px;vertical-align:middle;padding:11px;margin:-11px -7px;color:var(--ink)}.gh svg{position:static;display:block;width:22px;height:22px;fill:currentColor}.gh:hover{color:#ff4a1c}
 #about{padding:clamp(60px,12vh,120px) calc(var(--g) + 14px) 10vh}
 .big{font-size:clamp(23px,2.7vw,36px);line-height:1.25;font-weight:500;max-width:24em;margin-top:28px;letter-spacing:-.01em}
 h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
@@ -133,7 +134,7 @@ button:hover{background:#3a3a3a}
 <section class="film" id="film1">
   <svg aria-hidden="true"><path class="ln"/></svg>
   <div class="frame"><video src="flashmart-demo.mp4" poster="flashmart-poster.jpg" muted playsinline preload="metadata" data-from="15" data-to="27" aria-label="FlashMart demo: 5,000 simulated buyers, 500 units"></video><button class="play">Watch the demo, 1:12</button></div>
-  <p class="cap">Java, Spring Boot, Kafka, PostgreSQL, Redis. <a href="https://github.com/akshxnsh/FlashMart">See the code</a></p>
+  <p class="cap">Java, Spring Boot, Kafka, PostgreSQL, Redis. <a class="gh" href="https://github.com/akshxnsh/FlashMart" aria-label="FlashMart code on GitHub" title="FlashMart code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path id="gh" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a></p>
 </section>
 
 <section class="pin" id="pinS"><div class="stage" id="stS">
@@ -150,7 +151,7 @@ button:hover{background:#3a3a3a}
 <section class="film" id="film2">
   <svg aria-hidden="true"><path class="ln"/></svg>
   <div class="frame"><video src="sundown-demo.mp4" poster="sundown-poster.jpg" muted playsinline preload="metadata" data-from="80" data-to="96" aria-label="Sundown demo: one real overnight run, with the plug pulled at 9:03 PM"></video><button class="play">Watch the demo with sound, 2:35</button></div>
-  <p class="cap">TypeScript, Omega, Tirion, SonarQube Cloud. <a href="https://github.com/akshxnsh/sundown">See the code</a></p>
+  <p class="cap">TypeScript, Omega, Tirion, SonarQube Cloud. <a class="gh" href="https://github.com/akshxnsh/sundown" aria-label="Sundown code on GitHub" title="Sundown code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg></a></p>
 </section>
 
 <section class="pin short" id="pinC"><div class="stage" id="stC">
@@ -167,7 +168,7 @@ button:hover{background:#3a3a3a}
 <section class="film" id="filmC">
   <svg aria-hidden="true"><path class="ln"/></svg>
   <div class="frame"><video src="chainguard-demo.mp4" poster="chainguard-poster.jpg" muted playsinline preload="metadata" data-from="57" data-to="72" aria-label="ChainGuard demo, with subtitles: risk alerts for a sample importer"></video><button class="play up">Watch the demo with sound, 3:02</button></div>
-  <p class="cap">The company is a sample, the news and weather feeds are real. Python, FastAPI, Google ADK, PostgreSQL, Redis, React. <a href="https://github.com/akshxnsh/Supply-Chain-Intelligence-System">See the code</a></p>
+  <p class="cap">The company is a sample, the news and weather feeds are real. Python, FastAPI, Google ADK, PostgreSQL, Redis, React. <a class="gh" href="https://github.com/akshxnsh/Supply-Chain-Intelligence-System" aria-label="ChainGuard code on GitHub" title="ChainGuard code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg></a></p>
 </section>
 
 <section class="pin short" id="pinD"><div class="stage" id="stD">
@@ -184,7 +185,7 @@ button:hover{background:#3a3a3a}
   <svg aria-hidden="true"><path class="ln"/></svg>
   <!-- data-app is a separate demo copy with sample accounts; the button starts it in this window -->
   <div class="frame app" data-app="https://try-driveroncall.onrender.com/login"><picture class="shot"><source media="(max-width:600px)" srcset="driveroncall-phone.jpg"><img src="driveroncall.jpg" alt="The Driver-On-Call home page, listing drivers who are free nearby"></picture><div id="wake" role="status">Waking the app up. This can take a minute.</div><button class="play">Try it live</button></div>
-  <p class="cap">Pick a sample account, then search for MG Road, Bengaluru. Every visitor shares the same sample data, so don't type in real details. <a href="https://try-driveroncall.onrender.com/login" target="_blank" rel="noopener">Open it in a full tab</a><br>React, Tailwind, Node, Express, SQLite. <a href="https://github.com/akshxnsh/driver-on-call">See the code</a></p>
+  <p class="cap">Pick a sample account, then search for MG Road, Bengaluru. Every visitor shares the same sample data, so don't type in real details. <a href="https://try-driveroncall.onrender.com/login" target="_blank" rel="noopener">Open it in a full tab</a><br>React, Tailwind, Node, Express, SQLite. <a class="gh" href="https://github.com/akshxnsh/driver-on-call" aria-label="Driver-On-Call code on GitHub" title="Driver-On-Call code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg></a></p>
 </section>
 
 <section class="pin short" id="pinM"><div class="stage" id="stM">
@@ -200,7 +201,7 @@ button:hover{background:#3a3a3a}
     <pre id="log" tabindex="0" aria-label="Attack output"></pre>
     <div class="ctl"><button id="quick">Run the attack</button><button id="orig">Run my original Python script</button><span id="stat" role="status"></span></div>
   </div></div>
-  <p class="cap">Both run live in your browser with a new key every time. It is a simulation: the power readings are generated, not measured on a chip. Python, NumPy. <a href="https://github.com/akshxnsh/Breaking-mqom-using-CPA">See the code</a></p>
+  <p class="cap">Both run live in your browser with a new key every time. It is a simulation: the power readings are generated, not measured on a chip. Python, NumPy. <a class="gh" href="https://github.com/akshxnsh/Breaking-mqom-using-CPA" aria-label="Breaking MQOM code on GitHub" title="Breaking MQOM code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg></a></p>
 </section>
 
 <section id="about">
