@@ -91,6 +91,9 @@ section .frame video,section .frame .term,section .frame .shot,section .frame if
 #wake{inset:auto 24px 24px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 20px;font-size:16px;width:fit-content;display:none}.waking #wake{display:block}
 @media(max-width:600px){.frame.app{aspect-ratio:auto;height:min(640px,80svh)}#filmD{padding-left:14px}#filmD .cap{padding-left:26px}}
 .gh{display:inline-block;position:relative;top:-2px;vertical-align:middle;padding:11px;margin:-11px -7px;color:var(--ink)}.gh svg{position:static;display:block;width:22px;height:22px;fill:currentColor}.gh:hover{color:#ff4a1c}
+.proof{display:inline-flex;align-items:center;gap:5px;padding:12px 8px;margin:-12px 0 -12px 4px;font-size:16px;font-weight:400;letter-spacing:0;line-height:1.2;color:var(--soft);text-decoration:none;border:0;vertical-align:middle}.proof svg{position:static;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}.proof:hover{color:#ff4a1c}
+#cert{margin:auto;padding:0;width:min(760px,94vw);max-width:none;max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;border:3px solid #ff4a1c;background:#fff;color:var(--ink)}#cert::backdrop{background:rgba(19,19,19,.55)}
+#cert .row{position:sticky;top:0;margin:0;display:flex;align-items:center;justify-content:space-between;background:#fff;font-size:17px}#cert .row a,#cert .row button{margin:0;padding:12px 16px;font:inherit;color:inherit;background:none;border:0;text-decoration:none;cursor:pointer}#cert .row :hover{color:#ff4a1c}#cert .row :focus-visible{outline-offset:-4px}#cert img{display:block;width:100%;height:auto}
 #about{padding:clamp(60px,12vh,120px) calc(var(--g) + 14px) 10vh}
 .big{font-size:clamp(23px,2.7vw,36px);line-height:1.25;font-weight:500;max-width:24em;margin-top:28px;letter-spacing:-.01em}
 h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
@@ -212,7 +215,7 @@ button:hover{background:#3a3a3a}
   <div class="story"><p>I'm Akshansh, a computer science student at LNMIIT Jaipur, graduating in 2027. I love the part of software most people never see: the backend that keeps an order correct, a payment safe and a system running on its worst day.</p>
   <p>I learn fast by experimenting, lately with AI tools like Claude Code, Gemini and Google ADK. I let them speed me up, but I always check their work.</p>
   <p>Give me a hard problem and good people to solve it with, and I'm in.</p></div>
-  <div class="stop"><h3>Maruti Suzuki</h3><p class="when">Software Development Engineer Intern, June to July 2026</p><p>Built a full-stack inventory dashboard for the IT operations team that cut manual work by 40%.</p></div>
+  <div class="stop"><h3>Maruti Suzuki <a class="proof" id="certA" href="Maruti_Suzuki_Internship_Certificate.pdf" aria-label="Maruti Suzuki internship certificate" aria-haspopup="dialog"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5h6l3 3v10h-9zM9.5 1.5v3h3M5.8 9.6l1.6 1.6 2.9-3.2"/></svg>Certificate</a></h3><p class="when">Software Development Engineer Intern, June to July 2026</p><p>Built a full-stack inventory dashboard for the IT operations team that cut manual work by 40%.</p></div>
   <div class="stop"><h3>Plinth</h3><p class="when">Convenor of LNMIIT's annual tech fest, August 2025 to March 2026</p><p>Led 10+ teams, managed a budget of over ₹30&nbsp;lakh and raised over ₹5&nbsp;lakh in sponsorship.</p></div>
   <div class="stop"><h3>LNMIIT, Jaipur</h3><p class="when">B.Tech in Computer Science and Engineering, 2023 to 2027</p><p>Data structures and algorithms, databases, operating systems, and computer networks.</p></div>
   <div class="stop" style="max-width:none"><h3>What I used, and where</h3>
@@ -233,6 +236,18 @@ button:hover{background:#3a3a3a}
   <a class="mail" href="mailto:akshxnsh27.dev@gmail.com">akshxnsh27.dev@gmail.com</a>
 </section>
 
+<dialog id="cert" aria-label="Maruti Suzuki internship certificate">
+  <div class="row"><a href="Maruti_Suzuki_Internship_Certificate.pdf" download>Download PDF</a><button type="button">Close</button></div>
+  <img loading="lazy" src="maruti-certificate.webp" width="1571" height="2221" alt="Certificate from Maruti Suzuki India Limited: Akshansh Singh of LNMIIT, Jaipur completed an internship on the IT-Asset Dashboard project from 1 June to 13 July 2026, assessed as Excellent.">
+</dialog>
+
+<script>{
+// the link still opens the PDF itself if this script or <dialog> is missing
+const d=document.getElementById('cert'),a=document.getElementById('certA');
+if(d.showModal)a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();d.showModal();d.scrollTop=0});
+d.querySelector('button').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+}</script>
 <script src="mqom.js"></script>
 <script>{
 const $=i=>document.getElementById(i),B=document.body;
