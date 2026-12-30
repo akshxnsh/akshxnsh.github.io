@@ -86,9 +86,9 @@ section .frame video,section .frame .term,section .frame .shot,section .frame if
 #about{padding:clamp(60px,12vh,120px) calc(var(--g) + 14px) 10vh}
 .big{font-size:clamp(23px,2.7vw,36px);line-height:1.25;font-weight:500;max-width:24em;margin-top:28px;letter-spacing:-.01em}
 h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
-.me{display:grid;grid-template-columns:1fr minmax(0,430px);gap:40px;align-items:end}#face{position:relative;z-index:1;width:100%;height:auto;display:block}
-@media(max-width:860px){.me{grid-template-columns:1fr;gap:0}#face{grid-row:1;width:min(100%,400px);margin:0 auto}.me>div{margin-top:52px}}
-@media(min-width:861px){.me>div{padding-bottom:34px}.me .big{margin-top:20px;font-size:clamp(23px,2.25vw,34px);max-width:23em}}
+.me{display:grid;grid-template-columns:1fr minmax(0,clamp(380px,33.5vw,540px));gap:40px;align-items:end}#face{position:relative;z-index:1;width:100%;height:auto;display:block}
+@media(max-width:980px){.me{grid-template-columns:1fr;gap:0}#face{grid-row:1;width:min(100%,400px);margin:0 auto}.me>div{margin-top:52px}}
+@media(min-width:981px){.me>div{padding-bottom:34px}.me .big{margin-top:20px;font-size:clamp(22px,2.2vw,34px);max-width:25em}}
 .stop{margin-top:clamp(56px,9vh,88px);max-width:36em}.stop p{margin-top:8px}.stop .when{color:var(--soft)}
 #stack{margin:28px 0 0;max-width:900px}#stack div{display:grid;grid-template-columns:11em 1fr;gap:4px 24px;padding:14px 0;border-top:1px solid #dcdcdc}#stack dt{font-weight:800}#stack dd{margin:0}
 @media(max-width:600px){#stack div{grid-template-columns:1fr}}
@@ -199,11 +199,11 @@ button:hover{background:#3a3a3a}
 <section id="about">
   <svg aria-hidden="true"><path class="ln"/></svg>
   <div class="me"><div><h2>About me</h2>
-  <p class="big">I study computer science at LNMIIT, Jaipur, and graduate in 2027. Most of what I build sits behind the screen: APIs, queues, databases, and what they do on a bad day.</p></div>
+  <p class="big">I study computer science at LNMIIT, Jaipur, and graduate in 2027. I mostly build backends, the part of an app nobody notices until it breaks. So I try to break mine first: 5,000 buyers at once, the plug pulled halfway, the message queue down.</p></div>
   <img id="face" src="akshansh.webp" width="900" height="753" alt="Portrait of Akshansh Singh"></div>
-  <div class="stop"><h3>Maruti Suzuki</h3><p class="when">Software Development Engineer Intern, June to July 2026</p><p>Built the dashboard the IT team uses to track its equipment: 15+ APIs, logins for 5+ roles, and 40% less manual work.</p></div>
-  <div class="stop"><h3>Plinth</h3><p class="when">Convenor of LNMIIT's tech fest, August 2025 to March 2026</p><p>Ran a budget of over ₹30 lakh across 10+ teams, and helped raise over ₹5 lakh in sponsorship.</p></div>
-  <div class="stop"><h3>LNMIIT, Jaipur</h3><p class="when">B.Tech in Computer Science, 2023 to 2027</p></div>
+  <div class="stop"><h3>Maruti Suzuki</h3><p class="when">Software Development Engineer Intern, June to July 2026</p><p>I built a dashboard for the IT operations team to manage its equipment, from the screens to the 15+ APIs behind them. There are 5+ roles, and each can only do what it's allowed to. It cut the manual work by 40%, and the way I split up the backend made new features take 30% less effort to add.</p></div>
+  <div class="stop"><h3>Plinth</h3><p class="when">Convenor of LNMIIT's annual tech fest, August 2025 to March 2026</p><p>A fest is a big system made of people. I kept 10+ teams working together, from events and logistics to hospitality and finance. I managed a budget of over ₹30&nbsp;lakh and planned where it went, and I raised over ₹5&nbsp;lakh in sponsorship by bringing companies on board.</p></div>
+  <div class="stop"><h3>LNMIIT, Jaipur</h3><p class="when">B.Tech in Computer Science and Engineering, 2023 to 2027</p><p>Data structures and algorithms, databases, operating systems, and computer networks.</p></div>
   <div class="stop" style="max-width:none"><h3>What I used, and where</h3>
   <dl id="stack">
     <div><dt>FlashMart</dt><dd>Java, Spring Boot, Kafka, PostgreSQL, Redis, Flyway, Docker, Gatling, Prometheus, Grafana</dd></div>
