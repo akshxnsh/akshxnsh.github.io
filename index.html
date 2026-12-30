@@ -71,6 +71,7 @@ h2{font-size:clamp(44px,7vw,96px)}
 @media(max-width:600px){#key{grid-template-columns:repeat(12,1fr);gap:3px;font-size:13px}#key i{padding:5px 0}#log{font-size:13px}.ctl button{font-size:15px;padding:14px 14px}}
 #shut{fill:var(--line)}#slats{stroke:#fff;stroke-width:1.5;opacity:.55}#sold{fill:#fff;font-weight:800;text-anchor:middle;letter-spacing:-.02em}
 .shake{animation:shake .4s linear}@keyframes shake{20%{transform:translateX(9px)}45%{transform:translateX(-7px)}70%{transform:translateX(4px)}}
+section .frame video,section .frame .term,section .frame .shot,section .frame iframe{border:2px solid #131313}
 .js .frame>*{opacity:0}.js .frame.on>*{opacity:1;transition:opacity .6s}.frame.live .shot{visibility:hidden}.frame.live.waking .shot{visibility:visible}.frame.waking iframe{visibility:hidden}
 .cap{margin:16px 0 0 auto;width:min(100%,1040px);color:var(--soft);font-size:16px;padding-right:16px}
 .storm{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;opacity:0;transform:scale(.3);transition:opacity .5s,transform .7s}
@@ -97,7 +98,7 @@ h3{margin:0;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.02
 #sign{width:min(100%,760px);aspect-ratio:2.25;margin-top:clamp(50px,10vh,110px)}
 button{font:500 17px/1 inherit;font-family:inherit;margin-top:22px;padding:15px 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;cursor:pointer}
 button:hover{background:#3a3a3a}
-@media(max-width:600px){.frame .play.up{inset:18px 18px auto auto}.frame .play:not(.up){inset:auto auto 18px 18px}.frame .play{padding:14px 17px;font-size:14px}}
+@media(max-width:600px){.frame .play.up{inset:18px 18px auto auto}.frame .play:not(.up){inset:auto auto 18px 18px}.frame .play{padding:11px 14px;font-size:13px}}
 @media print{#bar{position:static}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
@@ -315,7 +316,7 @@ function layout(){
     L.s=measure(pS,d)}
   // videos: down the right margin, round the frame, then on
   films.forEach((v,i)=>{const f=box(v.frame,v.el),cb=box(v.cap,v.el).b,o=12,FH=v.el.clientHeight,y1=Math.max(f.b+30,cb-10);
-    let d=`M${rx} 0V${f.t-o}Q${rx} ${f.t} ${rx-o} ${f.t}H${f.l+o}Q${f.l} ${f.t} ${f.l} ${f.t+o}V${f.b-o}Q${f.l} ${f.b} ${f.l+o} ${f.b}H${rx-o}Q${rx} ${f.b} ${rx} ${f.b-o}V${f.t-o}V${y1}`;
+    let d=`M${rx} 0V${f.t-o}Q${rx} ${f.t} ${rx-o} ${f.t}H${f.l+o}Q${f.l} ${f.t} ${f.l} ${f.t+o}V${f.b-o}Q${f.l} ${f.b} ${f.l+o} ${f.b}H${rx-o}Q${rx} ${f.b} ${rx} ${f.b-o}V${f.t-o}`;v.fe=measure(v.p,d);d+=`V${y1}`;
     d+=`C${rx} ${FH-10} ${lx} ${y1+40} ${lx} ${FH}`;
     v.len=measure(v.p,d);v.t=[];let m=0;v.fr=0;
     for(let j=0;j<=240;j++){m=Math.max(m,v.p.getPointAtLength(v.len*j/240).y);v.t.push(m);if(m<=f.t+4)v.fr=v.len*j/240}});
@@ -335,7 +336,10 @@ function road(c){draw(pD,c,L.d);const got=c>=L.car-46*L.sc;stD.classList.toggle(
   $('man').style.opacity=c>L.d0&&!got?1:0;$('drv').style.opacity=got?1:0;ride($('man'),pD,Math.max(L.d0,c),L.sc,false);ride($('car'),pD,clamp(c,L.car,L.park),L.sc)}
 
 function film(v,ready,t,go){
-  const vh=innerHeight;if(ready)v.cur=v.el.getBoundingClientRect().bottom<0?v.len:go(v.cur,atY(v,vh*.8-v.el.getBoundingClientRect().top),.09);
+  const vh=innerHeight;if(ready){const b=v.el.getBoundingClientRect();let to=atY(v,vh*.8-b.top);
+    if(v.frame&&to>=v.fr)to=Math.max(to,v.fe); // once the line reaches a frame it closes the whole border, without waiting for more scrolling
+    v.cur=b.bottom<0?v.len:go(v.cur,to,.09)}
+  
   draw(v.p,v.cur,v.len);v.frame?.classList.toggle('on',ready&&v.cur>=v.fr*.97)}
 const full=v=>v.cur>v.len-6;
 
